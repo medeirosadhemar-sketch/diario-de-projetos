@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**16 posts** em **8 projetos**. Também publicados no LinkedIn.
+**17 posts** em **8 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-11-28 · **Launcher para Smart TV** · [Menu lateral da TV: de animação de largura para dois painéis com opacidade](posts/2026/11/2026-11-28-menu-lateral-trocar-a-animacao-de-largura-por-dois-paineis-c.md)
 - 2026-11-27 · **Dragon** · [Montar a pasta de música no container do Jellyfin sem quebrar o docker-compose](posts/2026/11/2026-11-27-montar-a-pasta-de-musica-no-container-sem-quebrar-o-docker-c.md)
 - 2026-11-26 · **Sukuna** · [Selecionando 1000 títulos com a nota ponderada do Top 250 do IMDb](posts/2026/11/2026-11-26-selecionando-1000-titulos-com-a-nota-ponderada-do-top-250-do.md)
 - 2026-11-25 · **Gerador de documentos com IA** · [Revisão de estrutura: laço até zero erros e avisos falsos removidos do verificador](posts/2026/11/2026-11-25-laco-de-correcao-ate-zero-erros-e-falsos-positivos-eliminado.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-11-21 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [Carrinho seguidor de linha com 11 circuitos discretos e nenhum microcontrolador](posts/2026/11/2026-11-21-carrinho-seguidor-de-linha-com-11-circuitos-discretos-e-nenh.md)
 - 2026-11-20 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Arquitetura de um equalizador de três bandas com somador e push-pull classe B/AB](posts/2026/11/2026-11-20-arquitetura-do-sistema-equalizador-de-tres-bandas-somador-e-.md)
 - 2026-11-19 · **Launcher para Smart TV** · [v1 contra v2 na TV: de 30–46 fps com travadas de 350 ms para 52–58 fps](posts/2026/11/2026-11-19-v1-contra-v2-de-3046-fps-com-travadas-de-350-ms-para-5258-fp.md)
-- 2026-11-18 · **Sukuna** · [Sukuna: 1000 filmes e séries gerados por uma cadeia de scripts sobre os datasets do IMDb](posts/2026/11/2026-11-18-sukuna-catalogo-de-1000-filmes-e-series-montado-a-partir-dos.md)
 
 ## Por projeto
 
@@ -47,6 +47,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 ### Launcher para Smart TV
 
 - [v1 contra v2 na TV: de 30–46 fps com travadas de 350 ms para 52–58 fps](posts/2026/11/2026-11-19-v1-contra-v2-de-3046-fps-com-travadas-de-350-ms-para-5258-fp.md) · 2026-11-19
+- [Menu lateral da TV: de animação de largura para dois painéis com opacidade](posts/2026/11/2026-11-28-menu-lateral-trocar-a-animacao-de-largura-por-dois-paineis-c.md) · 2026-11-28
 
 ### Sistema de estoque e cardápio
 

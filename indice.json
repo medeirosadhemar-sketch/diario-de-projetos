@@ -94,5 +94,11 @@
     "titulo": "Montar a pasta de música no container do Jellyfin sem quebrar o docker-compose",
     "projeto": "Dragon",
     "caminho": "posts/2026/11/2026-11-27-montar-a-pasta-de-musica-no-container-sem-quebrar-o-docker-c.md"
+  },
+  {
+    "data": "2026-11-28",
+    "titulo": "Menu lateral da TV: de animação de largura para dois painéis com opacidade",
+    "projeto": "Launcher para Smart TV",
+    "caminho": "posts/2026/11/2026-11-28-menu-lateral-trocar-a-animacao-de-largura-por-dois-paineis-c.md"
   }
 ]
