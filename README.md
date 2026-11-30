@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**18 posts** em **8 projetos**. Também publicados no LinkedIn.
+**19 posts** em **8 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-11-30 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Polarização do push-pull Darlington: de 204 Ω para 2,3 kΩ](posts/2026/11/2026-11-30-revisao-do-criterio-de-polarizacao-de-204-para-2-3-k-com-tra.md)
 - 2026-11-29 · **Sistema de estoque e cardápio** · [Do cardápio impresso ao banco: 133 itens, 12 seções e faixas de código PDV](posts/2026/11/2026-11-29-do-cardapio-impresso-ao-banco-133-itens-12-secoes-e-faixas-d.md)
 - 2026-11-28 · **Launcher para Smart TV** · [Menu lateral da TV: de animação de largura para dois painéis com opacidade](posts/2026/11/2026-11-28-menu-lateral-trocar-a-animacao-de-largura-por-dois-paineis-c.md)
 - 2026-11-27 · **Dragon** · [Montar a pasta de música no container do Jellyfin sem quebrar o docker-compose](posts/2026/11/2026-11-27-montar-a-pasta-de-musica-no-container-sem-quebrar-o-docker-c.md)
@@ -15,13 +16,13 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-11-23 · **Sistema de estoque e cardápio** · [Ampliação de 100 para 1000 produtos: coleta, seleção por vagas e instalação](posts/2026/11/2026-11-23-pipeline-de-ampliacao-de-100-para-1000-produtos-com-dados-re.md)
 - 2026-11-22 · **Dragon** · [Fundo de 3,9 MB travando o app: PNG 3200×2139 trocado por JPG de 424 KB](posts/2026/11/2026-11-22-fundo-de-3-9-mb-travando-o-app-png-32002139-trocado-por-jpg-.md)
 - 2026-11-21 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [Carrinho seguidor de linha com 11 circuitos discretos e nenhum microcontrolador](posts/2026/11/2026-11-21-carrinho-seguidor-de-linha-com-11-circuitos-discretos-e-nenh.md)
-- 2026-11-20 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Arquitetura de um equalizador de três bandas com somador e push-pull classe B/AB](posts/2026/11/2026-11-20-arquitetura-do-sistema-equalizador-de-tres-bandas-somador-e-.md)
 
 ## Por projeto
 
 ### Amplificador classe AB com equalizador de três bandas (banca)
 
 - [Arquitetura de um equalizador de três bandas com somador e push-pull classe B/AB](posts/2026/11/2026-11-20-arquitetura-do-sistema-equalizador-de-tres-bandas-somador-e-.md) · 2026-11-20
+- [Polarização do push-pull Darlington: de 204 Ω para 2,3 kΩ](posts/2026/11/2026-11-30-revisao-do-criterio-de-polarizacao-de-204-para-2-3-k-com-tra.md) · 2026-11-30
 
 ### Braço de papelão com motores CC (banca do 2º módulo)
 
