@@ -1,0 +1,16 @@
+# Diagrama de corpo livre do braço hidráulico: reação e momento na base
+
+**Projeto:** Braço hidráulico de papelão (banca do 1º módulo) · **Data:** 01/12/2026 · **Série:** parte 10
+
+[▶ Ver a animação](../../../videos/banca-1-arte-engenharia-010-diagrama-de-corpo-livre-e-reacao-na-base-1848-86-mn-e-153-56.mp4)
+
+![Equilíbrio na base com quatro grupos de massa, na posição padrão](../../../imagens/ilustracao-banca-1-arte-engenharia-010-diagrama-de-corpo-livre-e-reacao-na-base-1848-86-mn-e-153-56.png)
+
+![Estrutura do projeto com a parte deste post em destaque: Diagrama de corpo livre do braço hidráulico: reação e momento na base](../../../imagens/banca-1-arte-engenharia-010-diagrama-de-corpo-livre-e-reacao-na-base-1848-86-mn-e-153-56.png)
+
+Este é o diagrama de corpo livre (DCL) do braço hidráulico de papelão que montamos no grupo no 1º módulo de Engenharia de Sistemas Ciber-Físicos. O braço é acionado por pares de seringas ligados por mangueira, e nos testes com carga ele tombava. A gente já tinha o centro de massa de cada peça, pelo centro geométrico no Autocad com as coordenadas lidas no comando `ID`, e faltava saber quanto a base recebia e com que momento. Em vez de uma força por peça, juntamos as massas em quatro grupos: F4 é a carga, F1 a garra com as peças 1 e a seringa 1, F2 as peças 2 com a seringa 2, e F3 as peças 3, as seringas 3 e 4 e a base. Cada força fica no centro de massa do grupo, na vista lateral esquerda, em mN e mm.\
+Aí entra a teoria de corpo rígido em repouso, $\sum \vec F = 0$ e $\sum \vec M = 0$. Com as forças verticais, a reação da base é $F_b = F_1 + F_2 + F_3 + F_4$ e o momento é $M_b = \sum_i F_i d_i$, com $d_i$ o braço horizontal de cada força. Na posição padrão (peça 2 a 10°, peça 1 na horizontal), o braço original com 60 g deu $F_b$ = 1848,86 mN e $M_b$ = 153,56 mN·m. No modificado, as peças 3 e a base passaram para MDF, e as bases do trapézio das peças 3 foram de 40 e 70 mm para 44 e 77 mm. Como o resto da geometria ficou igual, trocamos só a carga e F3: com 180 g, 5,28 N e 389,96 mN·m. Depois conferi com esses números e $g \approx 9{,}81$ m/s², numa conta que não está no relatório. Tirando o peso da carga (0,589 N e 1,77 N), sobram uns 1,26 N de braço no original (cerca de 129 g) e 3,51 N no modificado (cerca de 358 g), diferença que bate com o MDF no grupo F3. Dividindo $M_b$ por $F_b$, a distância equivalente da resultante cai de uns 83 mm para uns 74 mm, mesmo com o triplo de carga.\
+Na posição crítica, com as peças 1 e 2 nos ângulos máximos (em média 46° e 50° no original), só escrevemos as forças de forma literal. A conclusão foi qualitativa: com uns 10 g no braço original, a linha de ação do peso total já começava a sair da base. O ponto de referência de $M_b$ e as parcelas de cada força estão no Apêndice B do relatório, que não está reproduzido aqui. O modelo também é estático, sem atrito do êmbolo nem pressão nas seringas, e esses efeitos apareceram depois, quando a peça 2 passou a girar sozinha sob carga. O próximo passo seria pôr valores na posição crítica para tirar a carga de tombamento da conta e comparar com os testes.
+
+---
+`#Estatica` `#DiagramaDeCorpoLivre` `#EngenhariaMecanica` `#CDIO` `#SistemasCiberFisicos`
