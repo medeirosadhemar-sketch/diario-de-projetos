@@ -2,6 +2,8 @@
 
 **Projeto:** Dragon · **Data:** 12/11/2026 · **Série:** parte 1
 
+[▶ Ver a animação](../../../videos/dragon-001-dragon-um-app-de-musica-proprio-em-cima-do-jellyfin.mp4)
+
 ![Cor por gênero no Mapa do Dragon: antes e depois do ajuste](../../../imagens/ilustracao-dragon-001-dragon-um-app-de-musica-proprio-em-cima-do-jellyfin.png)
 
 ![Estrutura do projeto com a parte deste post em destaque: Dragon: um app de música próprio em cima do Jellyfin](../../../imagens/dragon-001-dragon-um-app-de-musica-proprio-em-cima-do-jellyfin.png)
