@@ -1,0 +1,16 @@
+# Recriar o container do Jellyfin fora do CasaOS: o usuário 911 e o dono do /config
+
+**Projeto:** Dragon · **Data:** 02/12/2026 · **Série:** parte 13
+
+[▶ Ver a animação](../../../videos/dragon-013-recriar-o-container-fora-do-casaos-o-usuario-911-e-o-dono-do.mp4)
+
+![O mesmo up -d no terminal, sem e com as variáveis da imagem linuxserver](../../../imagens/ilustracao-dragon-013-recriar-o-container-fora-do-casaos-o-usuario-911-e-o-dono-do.png)
+
+![Estrutura do projeto com a parte deste post em destaque: Recriar o container do Jellyfin fora do CasaOS: o usuário 911 e o dono do /config](../../../imagens/dragon-013-recriar-o-container-fora-do-casaos-o-usuario-911-e-o-dono-do.png)
+
+Este é um detalhe de operação do Dragon, o app de música que eu construí sobre um Jellyfin no servidor de casa, instalado pelo CasaOS com uma imagem da linuxserver. Precisei mexer no compose para ligar a pasta de música do host ao container como `/data/music`, somente leitura. O script que faz isso parte de um backup do `docker-compose.yml` e valida o arquivo com `docker compose config` antes de subir. No último passo, rodei `docker compose up -d` direto no terminal. O container subiu como usuário 911 e trocou o dono do `/config`, que até então era o meu usuário (UID 1000). É nessa pasta que ficam o `branding.xml`, onde o `aplicar.sh` grava o CSS do tema do Dragon, a cópia legível do CSS ativo e os dados do Jellyfin.\
+Pela documentação das imagens da linuxserver (não é algo que eu medi), o app roda com um usuário interno criado pela imagem, e o UID/GID desse usuário vem de `PUID` e `PGID`. Sem as variáveis, o padrão é 911. Na inicialização, a imagem passa as pastas de trabalho, entre elas `/config`, para esse dono. Como `/config` é um volume ligado a uma pasta do host, a troca aparece nos arquivos do host. O CasaOS fornece essas variáveis quando sobe o app, mas no terminal ninguém fornece. A correção registrada na nota do projeto é `sudo env PUID=1000 PGID=1000 TZ=America/Sao_Paulo docker compose up -d`, rodado na pasta do app. Com `PUID` e `PGID` em 1000, o usuário interno fica igual ao meu, e `TZ` põe o container no fuso de São Paulo. O `env` vem depois do `sudo` porque o `sudo`, pelo padrão do sudoers, limpa o ambiente antes de executar. Por isso um `export PUID=1000` feito antes no shell não chegaria ao compose. No histórico do projeto ficou o resultado: PUID/PGID 1000, TZ de São Paulo e a biblioteca Música apontando para `/data/music`. Depois de reiniciar, a aba aberta no navegador pode ficar presa em "Servidor indisponível", e basta abrir a página de novo.\
+A regra vale só fora do CasaOS. Pelo painel (app Jellyfin, Volumes), as variáveis já vão preenchidas. O ponto fraco é que ela depende de eu lembrar: quem rodar só `docker compose up -d` naquela pasta volta a cair no 911. Uma ideia é deixar os valores num arquivo de ambiente lido pelo compose. Isso ainda não foi feito e precisa ser conferido para não conflitar com o que o CasaOS grava quando gerencia o app. Também não tenho anotado o efeito prático de um `/config` com dono 911 sobre os scripts que gravam ali. O que está registrado é a troca de dono e o comando que a evita.
+
+---
+`#Docker` `#DockerCompose` `#Jellyfin` `#Linux` `#SelfHosting`

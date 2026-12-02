@@ -118,5 +118,11 @@
     "titulo": "Diagrama de corpo livre do braço hidráulico: reação e momento na base",
     "projeto": "Braço hidráulico de papelão (banca do 1º módulo)",
     "caminho": "posts/2026/12/2026-12-01-diagrama-de-corpo-livre-e-reacao-na-base-1848-86-mn-e-153-56.md"
+  },
+  {
+    "data": "2026-12-02",
+    "titulo": "Recriar o container do Jellyfin fora do CasaOS: o usuário 911 e o dono do /config",
+    "projeto": "Dragon",
+    "caminho": "posts/2026/12/2026-12-02-recriar-o-container-fora-do-casaos-o-usuario-911-e-o-dono-do.md"
   }
 ]

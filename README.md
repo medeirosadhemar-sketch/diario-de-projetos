@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**20 posts** em **9 projetos**. Também publicados no LinkedIn.
+**21 posts** em **9 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-02 · **Dragon** · [Recriar o container do Jellyfin fora do CasaOS: o usuário 911 e o dono do /config](posts/2026/12/2026-12-02-recriar-o-container-fora-do-casaos-o-usuario-911-e-o-dono-do.md)
 - 2026-12-01 · **Braço hidráulico de papelão (banca do 1º módulo)** · [Diagrama de corpo livre do braço hidráulico: reação e momento na base](posts/2026/12/2026-12-01-diagrama-de-corpo-livre-e-reacao-na-base-1848-86-mn-e-153-56.md)
 - 2026-11-30 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Polarização do push-pull Darlington: de 204 Ω para 2,3 kΩ](posts/2026/11/2026-11-30-revisao-do-criterio-de-polarizacao-de-204-para-2-3-k-com-tra.md)
 - 2026-11-29 · **Sistema de estoque e cardápio** · [Do cardápio impresso ao banco: 133 itens, 12 seções e faixas de código PDV](posts/2026/11/2026-11-29-do-cardapio-impresso-ao-banco-133-itens-12-secoes-e-faixas-d.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-11-25 · **Gerador de documentos com IA** · [Revisão de estrutura: laço até zero erros e avisos falsos removidos do verificador](posts/2026/11/2026-11-25-laco-de-correcao-ate-zero-erros-e-falsos-positivos-eliminado.md)
 - 2026-11-24 · **Braço de papelão com motores CC (banca do 2º módulo)** · [Base giratória com motor CC num braço de papelão que era movido por seringas](posts/2026/11/2026-11-24-trocando-o-acionamento-hidraulico-de-um-braco-de-papelao-por.md)
 - 2026-11-23 · **Sistema de estoque e cardápio** · [Ampliação de 100 para 1000 produtos: coleta, seleção por vagas e instalação](posts/2026/11/2026-11-23-pipeline-de-ampliacao-de-100-para-1000-produtos-com-dados-re.md)
-- 2026-11-22 · **Dragon** · [Fundo de 3,9 MB travando o app: PNG 3200×2139 trocado por JPG de 424 KB](posts/2026/11/2026-11-22-fundo-de-3-9-mb-travando-o-app-png-32002139-trocado-por-jpg-.md)
 
 ## Por projeto
 
@@ -43,6 +43,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - [Conferir CSS pelos estilos calculados quando a página roda a 1 quadro/s](posts/2026/11/2026-11-17-conferir-css-pelos-estilos-calculados-quando-a-pagina-roda-a.md) · 2026-11-17
 - [Fundo de 3,9 MB travando o app: PNG 3200×2139 trocado por JPG de 424 KB](posts/2026/11/2026-11-22-fundo-de-3-9-mb-travando-o-app-png-32002139-trocado-por-jpg-.md) · 2026-11-22
 - [Montar a pasta de música no container do Jellyfin sem quebrar o docker-compose](posts/2026/11/2026-11-27-montar-a-pasta-de-musica-no-container-sem-quebrar-o-docker-c.md) · 2026-11-27
+- [Recriar o container do Jellyfin fora do CasaOS: o usuário 911 e o dono do /config](posts/2026/12/2026-12-02-recriar-o-container-fora-do-casaos-o-usuario-911-e-o-dono-do.md) · 2026-12-02
 
 ### Gerador de documentos com IA
 
