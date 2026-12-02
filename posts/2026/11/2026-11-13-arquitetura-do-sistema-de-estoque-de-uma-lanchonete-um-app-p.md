@@ -2,6 +2,8 @@
 
 **Projeto:** Sistema de estoque e cardápio · **Data:** 13/11/2026 · **Série:** parte 1
 
+[▶ Ver a animação](../../../videos/estoque-001-arquitetura-do-sistema-de-estoque-de-uma-lanchonete-um-app-p.mp4)
+
 ![O caminho de uma venda até o desvio por produto na conciliação](../../../imagens/ilustracao-estoque-001-arquitetura-do-sistema-de-estoque-de-uma-lanchonete-um-app-p.png)
 
 ![Estrutura do projeto com a parte deste post em destaque: Arquitetura do estoque de uma lanchonete: um app.py, SQLite e um container de 256 MB](../../../imagens/estoque-001-arquitetura-do-sistema-de-estoque-de-uma-lanchonete-um-app-p.png)
