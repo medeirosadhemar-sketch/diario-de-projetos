@@ -1,0 +1,16 @@
+# Dois barramentos: LM117 em 8,45 V para os motores e 7805 em 5 V para a lógica
+
+**Projeto:** Carrinho seguidor de linha sem microcontrolador (banca) · **Data:** 03/12/2026 · **Série:** parte 2
+
+[▶ Ver a animação](../../../videos/banca-10-sistemas-digitais-002-dois-barramentos-lm117-em-8-45-v-para-os-motores-e-7805-em-5.mp4)
+
+![Do cálculo de R2 no LM117 ao par de resistores usado na montagem](../../../imagens/ilustracao-banca-10-sistemas-digitais-002-dois-barramentos-lm117-em-8-45-v-para-os-motores-e-7805-em-5.png)
+
+![Estrutura do projeto com a parte deste post em destaque: Dois barramentos: LM117 em 8,45 V para os motores e 7805 em 5 V para a lógica](../../../imagens/banca-10-sistemas-digitais-002-dois-barramentos-lm117-em-8-45-v-para-os-motores-e-7805-em-5.png)
+
+No carrinho seguidor de linha que o grupo montou sem microcontrolador, só com CIs discretos, separamos a alimentação em dois barramentos. O Circuito 1 é um LM117HVH ajustado para 8,45 V e alimenta a potência dos motores. O Circuito 2 é um 7805 ligado na saída do primeiro, que dá 5,0 V para a lógica. O pacote definitivo são duas 18650 em série, 8,4 V com as células em 4,2 V. Na bancada pusemos o LM117HVH depois de uma fonte de 12 V para não desgastar a bateria na prototipagem longa. O HVH é a variante de alta tensão do LM317, que o documento indica para entrada acima de 35 V.\
+Pela teoria, o regulador mantém 1,25 V entre OUT e ADJ, então a corrente em R1 é fixa e $V_{out} = 1{,}25(1 + R_2/R_1) + I_{ADJ} R_2$. Desprezamos o termo de $I_{ADJ}$. Com o valor típico de 50 µA ele daria uns 69 mV em 1,38 kΩ, mas isso é estimativa e não medição. Com R1 = 240 Ω, o valor padrão do datasheet, $R_2 = 240 \times (8{,}45/1{,}25 - 1) = 1.382\,\Omega$, que não é valor comercial. No NI Multisim 14 usamos 1.368 Ω e a saída ficou em 8,375 V, 75 mV abaixo do alvo. Na montagem acabamos com 1,2 kΩ + 180 Ω da série E12 em série, 1.380 Ω, e $1{,}25 \times 6{,}75 = 8{,}438$ V. São uns 12 mV de erro, sem contar a tolerância dos resistores. Entraram ainda eletrolíticos de 10 µF / 25 V de filtro nos reguladores, cerâmicos de 100 nF junto aos CIs e um dissipador no LM117HVH.\
+No barramento de 5 V ficaram o 74HC05, o 74HC08, o 74HC74 dos flip-flops da FSM, o 74HC32 do multiplexador, os dois NE555 (PWM e clock da máquina de estados), os TCRT5000 e os LEDs, com GND comum para tudo. Os motores DC, chaveados pelos TIP120, ficam do lado de 8,45 V, e o ruído do chaveamento não entra direto na lógica. Segundo o documento, isso pesou mais na segunda etapa, quando entraram os flip-flops, porque uma borda falsa no clock muda o estado. Na simulação integrada `Thanos.ms14`, com os seis circuitos base, os barramentos ficaram estáveis com os motores chaveando. Três LEDs vermelhos com 330 Ω mostram se as tensões estão presentes. Algumas coisas não fecharam. O 8,438 V é calculado, porque as medições com multímetro previstas não foram registradas. Sobram 3,55 V sobre o LM117 e $P = (V_{in} - V_{out})I$, mas sem a corrente total não deu para calcular a potência. A eficiência teórica máxima fica em uns 70 % no LM117 e 59 % no 7805. Com a bateria, a folga do 7805 cai conforme as células descarregam, e isso ainda não caracterizamos.
+
+---
+`#Eletronica` `#PowerElectronics` `#LM317` `#HardwareDesign` `#CyberPhysicalSystems`

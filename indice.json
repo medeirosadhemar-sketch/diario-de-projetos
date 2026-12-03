@@ -124,5 +124,11 @@
     "titulo": "Recriar o container do Jellyfin fora do CasaOS: o usuário 911 e o dono do /config",
     "projeto": "Dragon",
     "caminho": "posts/2026/12/2026-12-02-recriar-o-container-fora-do-casaos-o-usuario-911-e-o-dono-do.md"
+  },
+  {
+    "data": "2026-12-03",
+    "titulo": "Dois barramentos: LM117 em 8,45 V para os motores e 7805 em 5 V para a lógica",
+    "projeto": "Carrinho seguidor de linha sem microcontrolador (banca)",
+    "caminho": "posts/2026/12/2026-12-03-dois-barramentos-lm117-em-8-45-v-para-os-motores-e-7805-em-5.md"
   }
 ]
