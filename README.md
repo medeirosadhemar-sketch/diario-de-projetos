@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**22 posts** em **9 projetos**. Também publicados no LinkedIn.
+**23 posts** em **9 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-04 · **Sistema de estoque e cardápio** · [Webhook de vendas com X-Token e idempotência por ref](posts/2026/12/2026-12-04-webhook-de-vendas-com-token-e-idempotencia-por-referencia.md)
 - 2026-12-03 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [Dois barramentos: LM117 em 8,45 V para os motores e 7805 em 5 V para a lógica](posts/2026/12/2026-12-03-dois-barramentos-lm117-em-8-45-v-para-os-motores-e-7805-em-5.md)
 - 2026-12-02 · **Dragon** · [Recriar o container do Jellyfin fora do CasaOS: o usuário 911 e o dono do /config](posts/2026/12/2026-12-02-recriar-o-container-fora-do-casaos-o-usuario-911-e-o-dono-do.md)
 - 2026-12-01 · **Braço hidráulico de papelão (banca do 1º módulo)** · [Diagrama de corpo livre do braço hidráulico: reação e momento na base](posts/2026/12/2026-12-01-diagrama-de-corpo-livre-e-reacao-na-base-1848-86-mn-e-153-56.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-11-27 · **Dragon** · [Montar a pasta de música no container do Jellyfin sem quebrar o docker-compose](posts/2026/11/2026-11-27-montar-a-pasta-de-musica-no-container-sem-quebrar-o-docker-c.md)
 - 2026-11-26 · **Sukuna** · [Selecionando 1000 títulos com a nota ponderada do Top 250 do IMDb](posts/2026/11/2026-11-26-selecionando-1000-titulos-com-a-nota-ponderada-do-top-250-do.md)
 - 2026-11-25 · **Gerador de documentos com IA** · [Revisão de estrutura: laço até zero erros e avisos falsos removidos do verificador](posts/2026/11/2026-11-25-laco-de-correcao-ate-zero-erros-e-falsos-positivos-eliminado.md)
-- 2026-11-24 · **Braço de papelão com motores CC (banca do 2º módulo)** · [Base giratória com motor CC num braço de papelão que era movido por seringas](posts/2026/11/2026-11-24-trocando-o-acionamento-hidraulico-de-um-braco-de-papelao-por.md)
 
 ## Por projeto
 
@@ -62,6 +62,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - [Deploy que troca só o código e nunca sobrescreve o banco SQLite](posts/2026/11/2026-11-16-deploy-que-troca-so-o-codigo-e-nunca-sobrescreve-o-banco.md) · 2026-11-16
 - [Ampliação de 100 para 1000 produtos: coleta, seleção por vagas e instalação](posts/2026/11/2026-11-23-pipeline-de-ampliacao-de-100-para-1000-produtos-com-dados-re.md) · 2026-11-23
 - [Do cardápio impresso ao banco: 133 itens, 12 seções e faixas de código PDV](posts/2026/11/2026-11-29-do-cardapio-impresso-ao-banco-133-itens-12-secoes-e-faixas-d.md) · 2026-11-29
+- [Webhook de vendas com X-Token e idempotência por ref](posts/2026/12/2026-12-04-webhook-de-vendas-com-token-e-idempotencia-por-referencia.md) · 2026-12-04
 
 ### Sukuna
 

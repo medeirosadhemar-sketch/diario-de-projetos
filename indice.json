@@ -130,5 +130,11 @@
     "titulo": "Dois barramentos: LM117 em 8,45 V para os motores e 7805 em 5 V para a lógica",
     "projeto": "Carrinho seguidor de linha sem microcontrolador (banca)",
     "caminho": "posts/2026/12/2026-12-03-dois-barramentos-lm117-em-8-45-v-para-os-motores-e-7805-em-5.md"
+  },
+  {
+    "data": "2026-12-04",
+    "titulo": "Webhook de vendas com X-Token e idempotência por ref",
+    "projeto": "Sistema de estoque e cardápio",
+    "caminho": "posts/2026/12/2026-12-04-webhook-de-vendas-com-token-e-idempotencia-por-referencia.md"
   }
 ]
