@@ -148,5 +148,11 @@
     "titulo": "Fundos que pesavam a GPU: só o ativo visível e nenhuma animação contínua",
     "projeto": "Launcher para Smart TV",
     "caminho": "posts/2026/12/2026-12-06-fundos-que-pesavam-a-gpu-so-o-ativo-visivel-e-nenhuma-animac.md"
+  },
+  {
+    "data": "2026-12-07",
+    "titulo": "separar-artistas.py: regravar tags de FLAC com mutagen sem tocar no áudio",
+    "projeto": "Dragon",
+    "caminho": "posts/2026/12/2026-12-07-separar-artistas-py-regravar-tags-de-flac-com-mutagen-sem-to.md"
   }
 ]
