@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**26 posts** em **9 projetos**. Também publicados no LinkedIn.
+**27 posts** em **9 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-08 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Orçamento de potência do push-pull em 12 V e 8 Ω](posts/2026/12/2026-12-08-orcamento-de-potencia-do-push-pull-em-12-v-e-8.md)
 - 2026-12-07 · **Dragon** · [separar-artistas.py: regravar tags de FLAC com mutagen sem tocar no áudio](posts/2026/12/2026-12-07-separar-artistas-py-regravar-tags-de-flac-com-mutagen-sem-to.md)
 - 2026-12-06 · **Launcher para Smart TV** · [Fundos que pesavam a GPU: só o ativo visível e nenhuma animação contínua](posts/2026/12/2026-12-06-fundos-que-pesavam-a-gpu-so-o-ativo-visivel-e-nenhuma-animac.md)
 - 2026-12-05 · **Sukuna** · [Cartazes de 13 MB para 1,3 MB e grade que carrega 60 por vez](posts/2026/12/2026-12-05-cartazes-de-13-mb-para-1-3-mb-e-grade-que-carrega-60-por-vez.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-01 · **Braço hidráulico de papelão (banca do 1º módulo)** · [Diagrama de corpo livre do braço hidráulico: reação e momento na base](posts/2026/12/2026-12-01-diagrama-de-corpo-livre-e-reacao-na-base-1848-86-mn-e-153-56.md)
 - 2026-11-30 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Polarização do push-pull Darlington: de 204 Ω para 2,3 kΩ](posts/2026/11/2026-11-30-revisao-do-criterio-de-polarizacao-de-204-para-2-3-k-com-tra.md)
 - 2026-11-29 · **Sistema de estoque e cardápio** · [Do cardápio impresso ao banco: 133 itens, 12 seções e faixas de código PDV](posts/2026/11/2026-11-29-do-cardapio-impresso-ao-banco-133-itens-12-secoes-e-faixas-d.md)
-- 2026-11-28 · **Launcher para Smart TV** · [Menu lateral da TV: de animação de largura para dois painéis com opacidade](posts/2026/11/2026-11-28-menu-lateral-trocar-a-animacao-de-largura-por-dois-paineis-c.md)
 
 ## Por projeto
 
@@ -23,6 +23,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 
 - [Arquitetura de um equalizador de três bandas com somador e push-pull classe B/AB](posts/2026/11/2026-11-20-arquitetura-do-sistema-equalizador-de-tres-bandas-somador-e-.md) · 2026-11-20
 - [Polarização do push-pull Darlington: de 204 Ω para 2,3 kΩ](posts/2026/11/2026-11-30-revisao-do-criterio-de-polarizacao-de-204-para-2-3-k-com-tra.md) · 2026-11-30
+- [Orçamento de potência do push-pull em 12 V e 8 Ω](posts/2026/12/2026-12-08-orcamento-de-potencia-do-push-pull-em-12-v-e-8.md) · 2026-12-08
 
 ### Braço de papelão com motores CC (banca do 2º módulo)
 
