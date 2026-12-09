@@ -160,5 +160,11 @@
     "titulo": "Orçamento de potência do push-pull em 12 V e 8 Ω",
     "projeto": "Amplificador classe AB com equalizador de três bandas (banca)",
     "caminho": "posts/2026/12/2026-12-08-orcamento-de-potencia-do-push-pull-em-12-v-e-8.md"
+  },
+  {
+    "data": "2026-12-09",
+    "titulo": "PWM de velocidade com NE555 astável e potenciômetro de 10 kΩ",
+    "projeto": "Carrinho seguidor de linha sem microcontrolador (banca)",
+    "caminho": "posts/2026/12/2026-12-09-pwm-de-velocidade-com-ne555-astavel-e-potenciometro-de-10-k.md"
   }
 ]
