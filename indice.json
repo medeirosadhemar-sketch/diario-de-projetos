@@ -166,5 +166,11 @@
     "titulo": "PWM de velocidade com NE555 astável e potenciômetro de 10 kΩ",
     "projeto": "Carrinho seguidor de linha sem microcontrolador (banca)",
     "caminho": "posts/2026/12/2026-12-09-pwm-de-velocidade-com-ne555-astavel-e-potenciometro-de-10-k.md"
+  },
+  {
+    "data": "2026-12-10",
+    "titulo": "Conciliação de estoque: saldo teórico contra contagem física, com desvio em % e em R$",
+    "projeto": "Sistema de estoque e cardápio",
+    "caminho": "posts/2026/12/2026-12-10-conciliacao-de-estoque-saldo-teorico-contra-contagem-fisica-.md"
   }
 ]
