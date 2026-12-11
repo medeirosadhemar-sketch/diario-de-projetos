@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**29 posts** em **9 projetos**. Também publicados no LinkedIn.
+**30 posts** em **9 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-11 · **Braço de papelão com motores CC (banca do 2º módulo)** · [Redução 84:15: de 23 RPM no motor para cerca de 4,1 RPM na base](posts/2026/12/2026-12-11-reducao-84-15-de-23-rpm-no-motor-para-cerca-de-4-1-rpm-na-ba.md)
 - 2026-12-10 · **Sistema de estoque e cardápio** · [Conciliação de estoque: saldo teórico contra contagem física, com desvio em % e em R$](posts/2026/12/2026-12-10-conciliacao-de-estoque-saldo-teorico-contra-contagem-fisica-.md)
 - 2026-12-09 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [PWM de velocidade com NE555 astável e potenciômetro de 10 kΩ](posts/2026/12/2026-12-09-pwm-de-velocidade-com-ne555-astavel-e-potenciometro-de-10-k.md)
 - 2026-12-08 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Orçamento de potência do push-pull em 12 V e 8 Ω](posts/2026/12/2026-12-08-orcamento-de-potencia-do-push-pull-em-12-v-e-8.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-04 · **Sistema de estoque e cardápio** · [Webhook de vendas com X-Token e idempotência por ref](posts/2026/12/2026-12-04-webhook-de-vendas-com-token-e-idempotencia-por-referencia.md)
 - 2026-12-03 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [Dois barramentos: LM117 em 8,45 V para os motores e 7805 em 5 V para a lógica](posts/2026/12/2026-12-03-dois-barramentos-lm117-em-8-45-v-para-os-motores-e-7805-em-5.md)
 - 2026-12-02 · **Dragon** · [Recriar o container do Jellyfin fora do CasaOS: o usuário 911 e o dono do /config](posts/2026/12/2026-12-02-recriar-o-container-fora-do-casaos-o-usuario-911-e-o-dono-do.md)
-- 2026-12-01 · **Braço hidráulico de papelão (banca do 1º módulo)** · [Diagrama de corpo livre do braço hidráulico: reação e momento na base](posts/2026/12/2026-12-01-diagrama-de-corpo-livre-e-reacao-na-base-1848-86-mn-e-153-56.md)
 
 ## Por projeto
 
@@ -28,6 +28,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 ### Braço de papelão com motores CC (banca do 2º módulo)
 
 - [Base giratória com motor CC num braço de papelão que era movido por seringas](posts/2026/11/2026-11-24-trocando-o-acionamento-hidraulico-de-um-braco-de-papelao-por.md) · 2026-11-24
+- [Redução 84:15: de 23 RPM no motor para cerca de 4,1 RPM na base](posts/2026/12/2026-12-11-reducao-84-15-de-23-rpm-no-motor-para-cerca-de-4-1-rpm-na-ba.md) · 2026-12-11
 
 ### Braço hidráulico de papelão (banca do 1º módulo)
 

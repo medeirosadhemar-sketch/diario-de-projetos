@@ -1,0 +1,16 @@
+# Redução 84:15: de 23 RPM no motor para cerca de 4,1 RPM na base
+
+**Projeto:** Braço de papelão com motores CC (banca do 2º módulo) · **Data:** 11/12/2026 · **Série:** parte 6
+
+[▶ Ver a animação](../../../videos/banca-2-eletrificacao-006-reducao-84-15-de-23-rpm-no-motor-para-cerca-de-4-1-rpm-na-ba.mp4)
+
+![A rotação cai na razão dos dentes, contada pelos diâmetros primitivos](../../../imagens/ilustracao-banca-2-eletrificacao-006-reducao-84-15-de-23-rpm-no-motor-para-cerca-de-4-1-rpm-na-ba.png)
+
+![Estrutura do projeto com a parte deste post em destaque: Redução 84:15: de 23 RPM no motor para cerca de 4,1 RPM na base](../../../imagens/banca-2-eletrificacao-006-reducao-84-15-de-23-rpm-no-motor-para-cerca-de-4-1-rpm-na-ba.png)
+
+Neste módulo o grupo substituiu o acionamento hidráulico de um braço de papelão por acionamento elétrico, e nós eletrificamos o giro da base com um micromotor CC. O circuito tem chave de inversão de polaridade, chave liga/desliga e um potenciômetro de 1 kΩ em paralelo com um resistor de 470 Ω para a velocidade. Com o potenciômetro em 0°, que dá a resistência equivalente mínima (3 Ω), medimos 9,09 V no motor, 0,0623 A e 23 RPM no eixo (2,409 rad/s). A meta da concepção mecânica era cerca de 0,48 rad/s na base, 4,64 RPM, então precisava de uma redução entre o eixo e a base.\
+Usamos um par de engrenagens de dentes retos em acrílico, módulo 1: a do motor com 15 dentes ($d_p$ = 15 mm, $d_e$ = 17 mm) e a da base com 84 ($d_p$ = 84 mm, $d_e$ = 86 mm), passo de 3,14 mm. Pela teoria, a velocidade tangencial no primitivo é igual nas duas, $\omega_1 r_{p1} = \omega_2 r_{p2}$, e com $d_p = m z$ isso vira $i = z_2/z_1 = 84/15 = 5{,}6$; a distância entre centros teórica fica $(15+84)/2 = 49{,}5$ mm. Depois refiz as contas com os valores do relatório numa conta curta em Python (`n_base = n_motor / i`), que não faz parte dele: 4,107 RPM, ou 0,430 rad/s, cerca de 11,5% abaixo da meta. O 4,107 RPM aparece na avaliação elétrica e o 0,43 rad/s na mecânica, mas são o mesmo $23/5{,}6$. A relação que daria a meta exata seria $23/4{,}64 \approx 4{,}96$; ficamos com 5,6 e consideramos a velocidade suficiente. Também achei um erro nosso: no relatório atribuímos a velocidade à relação entre os raios externos, mas $86/17 \approx 5{,}06$, e quem fecha com o resultado são os primitivos.\
+Montada, a base fez o giro completo de 360° nos dois sentidos, com a engrenagem maior apoiada num pino de madeira com rolamento no centro e as chaves e o potenciômetro numa caixa controladora. O problema mais sério foi o motor mal fixado na caixa: em uso prolongado, ou com a engrenagem da base mal encaixada, os dentes às vezes desengrenam e a relação de 5,6 some. A correção é refixar o motor. Invertendo o sentido várias vezes em velocidade muito baixa o motor tende a parar, mas isso vem da faixa de resistência do controle, não da redução. Na teoria o torque na saída sobe pelo mesmo fator $i$, com perdas por atrito e folga, só que no relatório calculamos o torque apenas no eixo do motor e não medimos na base. Num próximo projeto eu escolheria o número de dentes a partir da rotação medida e conferiria a relação pelos primitivos antes do corte.
+
+---
+`#EngenhariaMecanica` `#Engrenagens` `#MotorCC` `#SistemasCiberFisicos` `#Mecatronica`
