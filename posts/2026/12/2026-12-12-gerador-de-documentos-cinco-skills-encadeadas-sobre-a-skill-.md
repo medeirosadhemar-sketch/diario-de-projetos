@@ -1,0 +1,16 @@
+# Gerador de documentos: cinco skills encadeadas sobre a skill docx
+
+**Projeto:** Gerador de documentos com IA · **Data:** 12/12/2026 · **Série:** parte 1
+
+[▶ Ver a animação](../../../videos/gerador-skills-001-gerador-de-documentos-cinco-skills-encadeadas-sobre-a-skill-.mp4)
+
+![Ordem fixa de cada rodada: crítico primeiro, estrutura depois do conteúdo](../../../imagens/ilustracao-gerador-skills-001-gerador-de-documentos-cinco-skills-encadeadas-sobre-a-skill-.png)
+
+![Estrutura do projeto com a parte deste post em destaque: Gerador de documentos: cinco skills encadeadas sobre a skill docx](../../../imagens/gerador-skills-001-gerador-de-documentos-cinco-skills-encadeadas-sobre-a-skill-.png)
+
+O Gerador de documentos é o conjunto de skills do Claude Code que uso para fazer relatórios acadêmicos em Word no padrão ABNT. São cinco skills com papéis separados (`escopo`, `relatorio-abnt`, `critico`, `revisar-estrutura`, `professor`) que trocam dados por arquivos como `parecer.json` e `aplicado.md`. O .docx sai da skill docx da Anthropic, com docx-js e o `validate.py` dela. O catálogo `escopo/referencia/topicos.json` é fonte única: o `analisar.py` lê esse arquivo para montar o checklist, e o `novo.js` lê o mesmo arquivo para montar o esqueleto. A construção é um comando, `construir.sh [--rascunho] conteudo.js "Relatorio Lab02 ABNT.docx"`. Ele gera o .docx, renderiza no LibreOffice, mede as páginas dos títulos e repete até o sumário estabilizar, depois valida e roda a revisão de texto. Para com erro se um título não aparece no PDF, se o sumário não estabiliza ou se a validação falha. O `--rascunho` pula o LanguageTool.\
+Essa é a versão 0. Depois vêm 5 rodadas, sempre na mesma ordem. O crítico escreve `critica/rodada-N/parecer.json`, a relatorio-abnt aplica no `conteudo.js`, registra o `aplicado.md` e reconstrói, a `revisar-estrutura` passa os 12 passos e por último vem a revisão de texto. A estrutura fica depois porque as mudanças pedidas pelo crítico mexem nas quebras de página. O crítico quebra o documento em blocos §N e o roteiro em itens R1…Rn. Ele dá nota de 0 a 10 em riqueza, clareza, rigor e linguagem, com no máximo 6 prioridades por parecer, e o que não está na fonte vira `[falta: …]`. Da rodada 2 em diante ele lê o `aplicado.md`, e uma recusa justificada não volta. O `revisar.sh` lê o PDF com pymupdf e o .docx com python-docx. Ele contorna cada problema numa imagem da página (vermelho para erro, laranja para aviso) e sai com código 1 se houver erro. O professor só entra no documento final e não edita nada: `trava.py inicio` grava o hash do .docx e do `conteudo.js`, e `trava.py conferir` mostra se algo mudou.\
+Ficaram três limitações. As medidas de página vêm do LibreOffice, com Tinos no lugar da Times (mesmas métricas). O Word pode quebrar uma linha em outro ponto, então em documentos com quebras justas confiro 2 ou 3 páginas no Word. Tabela que passa de uma página repete o cabeçalho, mas não escreve (continua), e por enquanto divido a tabela no `conteudo.js`. E o `analisar.py` busca palavras, então a sugestão de tópicos ainda precisa ser conferida contra o roteiro antes de virar checklist.
+
+---
+`#ClaudeCode` `#Automacao` `#docx` `#ABNT` `#EngenhariaDeSoftware`
