@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**31 posts** em **9 projetos**. Também publicados no LinkedIn.
+**32 posts** em **9 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-13 · **Sukuna** · [App Android em WebView com a mesma origem dentro e fora de casa](posts/2026/12/2026-12-13-app-android-em-webview-que-mantem-a-mesma-origem-dentro-e-fo.md)
 - 2026-12-12 · **Gerador de documentos com IA** · [Gerador de documentos: cinco skills encadeadas sobre a skill docx](posts/2026/12/2026-12-12-gerador-de-documentos-cinco-skills-encadeadas-sobre-a-skill-.md)
 - 2026-12-11 · **Braço de papelão com motores CC (banca do 2º módulo)** · [Redução 84:15: de 23 RPM no motor para cerca de 4,1 RPM na base](posts/2026/12/2026-12-11-reducao-84-15-de-23-rpm-no-motor-para-cerca-de-4-1-rpm-na-ba.md)
 - 2026-12-10 · **Sistema de estoque e cardápio** · [Conciliação de estoque: saldo teórico contra contagem física, com desvio em % e em R$](posts/2026/12/2026-12-10-conciliacao-de-estoque-saldo-teorico-contra-contagem-fisica-.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-06 · **Launcher para Smart TV** · [Fundos que pesavam a GPU: só o ativo visível e nenhuma animação contínua](posts/2026/12/2026-12-06-fundos-que-pesavam-a-gpu-so-o-ativo-visivel-e-nenhuma-animac.md)
 - 2026-12-05 · **Sukuna** · [Cartazes de 13 MB para 1,3 MB e grade que carrega 60 por vez](posts/2026/12/2026-12-05-cartazes-de-13-mb-para-1-3-mb-e-grade-que-carrega-60-por-vez.md)
 - 2026-12-04 · **Sistema de estoque e cardápio** · [Webhook de vendas com X-Token e idempotência por ref](posts/2026/12/2026-12-04-webhook-de-vendas-com-token-e-idempotencia-por-referencia.md)
-- 2026-12-03 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [Dois barramentos: LM117 em 8,45 V para os motores e 7805 em 5 V para a lógica](posts/2026/12/2026-12-03-dois-barramentos-lm117-em-8-45-v-para-os-motores-e-7805-em-5.md)
 
 ## Por projeto
 
@@ -76,3 +76,4 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - [Sukuna: 1000 filmes e séries gerados por uma cadeia de scripts sobre os datasets do IMDb](posts/2026/11/2026-11-18-sukuna-catalogo-de-1000-filmes-e-series-montado-a-partir-dos.md) · 2026-11-18
 - [Selecionando 1000 títulos com a nota ponderada do Top 250 do IMDb](posts/2026/11/2026-11-26-selecionando-1000-titulos-com-a-nota-ponderada-do-top-250-do.md) · 2026-11-26
 - [Cartazes de 13 MB para 1,3 MB e grade que carrega 60 por vez](posts/2026/12/2026-12-05-cartazes-de-13-mb-para-1-3-mb-e-grade-que-carrega-60-por-vez.md) · 2026-12-05
+- [App Android em WebView com a mesma origem dentro e fora de casa](posts/2026/12/2026-12-13-app-android-em-webview-que-mantem-a-mesma-origem-dentro-e-fo.md) · 2026-12-13
