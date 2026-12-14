@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**32 posts** em **9 projetos**. Também publicados no LinkedIn.
+**33 posts** em **9 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-14 · **Launcher para Smart TV** · [Na LG o Home retoma a tela: vigia que tenta de novo a cada 1,5 s](posts/2026/12/2026-12-14-na-lg-o-home-retoma-a-tela-vigia-que-tenta-de-novo-a-cada-1-.md)
 - 2026-12-13 · **Sukuna** · [App Android em WebView com a mesma origem dentro e fora de casa](posts/2026/12/2026-12-13-app-android-em-webview-que-mantem-a-mesma-origem-dentro-e-fo.md)
 - 2026-12-12 · **Gerador de documentos com IA** · [Gerador de documentos: cinco skills encadeadas sobre a skill docx](posts/2026/12/2026-12-12-gerador-de-documentos-cinco-skills-encadeadas-sobre-a-skill-.md)
 - 2026-12-11 · **Braço de papelão com motores CC (banca do 2º módulo)** · [Redução 84:15: de 23 RPM no motor para cerca de 4,1 RPM na base](posts/2026/12/2026-12-11-reducao-84-15-de-23-rpm-no-motor-para-cerca-de-4-1-rpm-na-ba.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-07 · **Dragon** · [separar-artistas.py: regravar tags de FLAC com mutagen sem tocar no áudio](posts/2026/12/2026-12-07-separar-artistas-py-regravar-tags-de-flac-com-mutagen-sem-to.md)
 - 2026-12-06 · **Launcher para Smart TV** · [Fundos que pesavam a GPU: só o ativo visível e nenhuma animação contínua](posts/2026/12/2026-12-06-fundos-que-pesavam-a-gpu-so-o-ativo-visivel-e-nenhuma-animac.md)
 - 2026-12-05 · **Sukuna** · [Cartazes de 13 MB para 1,3 MB e grade que carrega 60 por vez](posts/2026/12/2026-12-05-cartazes-de-13-mb-para-1-3-mb-e-grade-que-carrega-60-por-vez.md)
-- 2026-12-04 · **Sistema de estoque e cardápio** · [Webhook de vendas com X-Token e idempotência por ref](posts/2026/12/2026-12-04-webhook-de-vendas-com-token-e-idempotencia-por-referencia.md)
 
 ## Por projeto
 
@@ -61,6 +61,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - [v1 contra v2 na TV: de 30–46 fps com travadas de 350 ms para 52–58 fps](posts/2026/11/2026-11-19-v1-contra-v2-de-3046-fps-com-travadas-de-350-ms-para-5258-fp.md) · 2026-11-19
 - [Menu lateral da TV: de animação de largura para dois painéis com opacidade](posts/2026/11/2026-11-28-menu-lateral-trocar-a-animacao-de-largura-por-dois-paineis-c.md) · 2026-11-28
 - [Fundos que pesavam a GPU: só o ativo visível e nenhuma animação contínua](posts/2026/12/2026-12-06-fundos-que-pesavam-a-gpu-so-o-ativo-visivel-e-nenhuma-animac.md) · 2026-12-06
+- [Na LG o Home retoma a tela: vigia que tenta de novo a cada 1,5 s](posts/2026/12/2026-12-14-na-lg-o-home-retoma-a-tela-vigia-que-tenta-de-novo-a-cada-1-.md) · 2026-12-14
 
 ### Sistema de estoque e cardápio
 

@@ -1,0 +1,16 @@
+# Na LG o Home retoma a tela: vigia que tenta de novo a cada 1,5 s
+
+**Projeto:** Launcher para Smart TV · **Data:** 14/12/2026 · **Série:** parte 19
+
+[▶ Ver a animação](../../../videos/launcher-tv-019-na-lg-o-home-retoma-a-tela-vigia-que-tenta-de-novo-a-cada-1-.mp4)
+
+![Abrir uma vez perdia para o Home da LG; insistir em ciclo curto segura a tela](../../../imagens/ilustracao-launcher-tv-019-na-lg-o-home-retoma-a-tela-vigia-que-tenta-de-novo-a-cada-1-.png)
+
+![Estrutura do projeto com a parte deste post em destaque: Na LG o Home retoma a tela: vigia que tenta de novo a cada 1,5 s](../../../imagens/launcher-tv-019-na-lg-o-home-retoma-a-tela-vigia-que-tenta-de-novo-a-cada-1-.png)
+
+Este post é da série sobre o launcher web que fiz para duas TVs da casa, uma Samsung com Tizen 8.0 e uma LG com webOS 25, e trata de um detalhe que só apareceu na LG. O launcher é um app HTML/JavaScript instalado pelo Developer Mode e não substitui o sistema da TV: o botão Home continua abrindo a tela do fabricante, e nenhuma das duas plataformas deixa um app trocar o Home ou mudar as configurações para abrir algo ao ligar. Por isso a parte de abrir ao ligar ficou fora da TV, num processo no servidor de casa (CasaOS) que chamo de vigia, que observa a TV pela rede e manda abrir o app. Tem um para cada TV, `~/LauncherTV/servidor/tv-launcher-vigia` para a Samsung e `~/LauncherTV/servidor/lg-launcher-vigia.sh` para a LG, e como os dois rodam no servidor nenhum depende do notebook ligado.\
+O da Samsung reage a uma transição: a cada 3 s lê o `PowerState` pela API local da TV, quando ele passa de desligada para ligada espera 6 s, abre o launcher e confere se ficou na frente, com até 4 tentativas. A instalação é pelo `instalar-vigia.sh`, que põe o vigia no cron em `@reboot` e a cada 5 min, com `flock` para o cron não subir uma segunda cópia enquanto a primeira roda. Pelos parâmetros, a primeira abertura cai em $t_{abrir} = t_{detecção} + 6\ \text{s}$ com $t_{detecção} \in [0, 3]$ s, ou seja entre 6 e 9 s depois de ligar. Na LG essa ideia de abrir uma vez no momento certo não segurava a tela, porque o Home retoma a frente depois de o launcher abrir, e uma tentativa única perdia mesmo dando certo. Acabei trocando o evento único por repetição: o vigia da LG tenta abrir de novo a cada 1,5 s, e se o Home pegar a tela entre duas tentativas a seguinte devolve. Por dedução a partir do intervalo, e não por medição, o tempo em que o Home fica sozinho na frente é limitado por $t_{Home} \le 1{,}5\ \text{s} + t_{abrir\ app}$ enquanto o vigia continuar tentando. Testei desligando e ligando a TV, e o launcher abriu sozinho e ficou na frente.\
+Ficaram pontas soltas. Minhas notas não registram quando o vigia da LG para de tentar nem como ele percebe que o launcher está estável, e quero documentar esse critério. O da Samsung está pronto, mas falta rodar o `instalar-vigia.sh` no servidor e testar com um ciclo real, então ainda não tenho medição dele. Se o servidor estiver desligado, nenhuma TV abre o launcher e as duas mostram a tela padrão do fabricante, o que considero aceitável para uso em casa. E como a disputa com o Home na LG é resolvida por insistência e não por configuração, uma atualização do webOS que mude o tempo em que o Home retoma a tela pode pedir ajuste no intervalo de 1,5 s.
+
+---
+`#webOS` `#Tizen` `#SmartTV` `#Automacao` `#Linux`
