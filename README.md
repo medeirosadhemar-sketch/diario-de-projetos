@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**33 posts** em **9 projetos**. Também publicados no LinkedIn.
+**34 posts** em **9 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-15 · **Dragon** · [Build de imagem Docker que derrubou o servidor por 10 minutos](posts/2026/12/2026-12-15-build-de-imagem-docker-que-derrubou-o-servidor-por-10-minuto.md)
 - 2026-12-14 · **Launcher para Smart TV** · [Na LG o Home retoma a tela: vigia que tenta de novo a cada 1,5 s](posts/2026/12/2026-12-14-na-lg-o-home-retoma-a-tela-vigia-que-tenta-de-novo-a-cada-1-.md)
 - 2026-12-13 · **Sukuna** · [App Android em WebView com a mesma origem dentro e fora de casa](posts/2026/12/2026-12-13-app-android-em-webview-que-mantem-a-mesma-origem-dentro-e-fo.md)
 - 2026-12-12 · **Gerador de documentos com IA** · [Gerador de documentos: cinco skills encadeadas sobre a skill docx](posts/2026/12/2026-12-12-gerador-de-documentos-cinco-skills-encadeadas-sobre-a-skill-.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-08 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Orçamento de potência do push-pull em 12 V e 8 Ω](posts/2026/12/2026-12-08-orcamento-de-potencia-do-push-pull-em-12-v-e-8.md)
 - 2026-12-07 · **Dragon** · [separar-artistas.py: regravar tags de FLAC com mutagen sem tocar no áudio](posts/2026/12/2026-12-07-separar-artistas-py-regravar-tags-de-flac-com-mutagen-sem-to.md)
 - 2026-12-06 · **Launcher para Smart TV** · [Fundos que pesavam a GPU: só o ativo visível e nenhuma animação contínua](posts/2026/12/2026-12-06-fundos-que-pesavam-a-gpu-so-o-ativo-visivel-e-nenhuma-animac.md)
-- 2026-12-05 · **Sukuna** · [Cartazes de 13 MB para 1,3 MB e grade que carrega 60 por vez](posts/2026/12/2026-12-05-cartazes-de-13-mb-para-1-3-mb-e-grade-que-carrega-60-por-vez.md)
 
 ## Por projeto
 
@@ -49,6 +49,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - [Montar a pasta de música no container do Jellyfin sem quebrar o docker-compose](posts/2026/11/2026-11-27-montar-a-pasta-de-musica-no-container-sem-quebrar-o-docker-c.md) · 2026-11-27
 - [Recriar o container do Jellyfin fora do CasaOS: o usuário 911 e o dono do /config](posts/2026/12/2026-12-02-recriar-o-container-fora-do-casaos-o-usuario-911-e-o-dono-do.md) · 2026-12-02
 - [separar-artistas.py: regravar tags de FLAC com mutagen sem tocar no áudio](posts/2026/12/2026-12-07-separar-artistas-py-regravar-tags-de-flac-com-mutagen-sem-to.md) · 2026-12-07
+- [Build de imagem Docker que derrubou o servidor por 10 minutos](posts/2026/12/2026-12-15-build-de-imagem-docker-que-derrubou-o-servidor-por-10-minuto.md) · 2026-12-15
 
 ### Gerador de documentos com IA
 

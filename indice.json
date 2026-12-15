@@ -196,5 +196,11 @@
     "titulo": "Na LG o Home retoma a tela: vigia que tenta de novo a cada 1,5 s",
     "projeto": "Launcher para Smart TV",
     "caminho": "posts/2026/12/2026-12-14-na-lg-o-home-retoma-a-tela-vigia-que-tenta-de-novo-a-cada-1-.md"
+  },
+  {
+    "data": "2026-12-15",
+    "titulo": "Build de imagem Docker que derrubou o servidor por 10 minutos",
+    "projeto": "Dragon",
+    "caminho": "posts/2026/12/2026-12-15-build-de-imagem-docker-que-derrubou-o-servidor-por-10-minuto.md"
   }
 ]
