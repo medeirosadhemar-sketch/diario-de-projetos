@@ -1,0 +1,16 @@
+# Esquema do banco: 9 tabelas e 2 índices para estoque, cardápio, vendas e inventário
+
+**Projeto:** Sistema de estoque e cardápio · **Data:** 16/12/2026 · **Série:** parte 2
+
+[▶ Ver a animação](../../../videos/estoque-codigo-002-esquema-do-banco-9-tabelas-e-2-indices-para-estoque-cardapio.mp4)
+
+![Trechos do esquema guardado na string ESQUEMA do app.py](../../../imagens/ilustracao-estoque-codigo-002-esquema-do-banco-9-tabelas-e-2-indices-para-estoque-cardapio.png)
+
+![Estrutura do projeto com a parte deste post em destaque: Esquema do banco: 9 tabelas e 2 índices para estoque, cardápio, vendas e inventário](../../../imagens/estoque-codigo-002-esquema-do-banco-9-tabelas-e-2-indices-para-estoque-cardapio.png)
+
+O sistema de estoque e cardápio que fiz para uma lanchonete usa um único arquivo SQLite. O esquema inteiro está na string `ESQUEMA` do `app.py`: 9 tabelas e 2 índices, tudo com `IF NOT EXISTS`, então rodar de novo num banco existente não quebra nada. O script que monta o banco inicial aproveita isso. Ele lê a string com `split('ESQUEMA = """')`, sem importar o FastAPI, e executa com `executescript`. Em `produtos` ficam `saldo`, `custo_medio` e o par `medida`/`conteudo`; uma garrafa de 998 ml fica com `medida='ml'` e `conteudo=998`. O código de barras ficou em `eans`, com o próprio EAN como chave primária e um `fator`. Num produto por kg, o fator é o peso da embalagem tirado do nome, e se o nome não tem peso o código não é vinculado.\
+No meio fica `movimentos`: uma linha por evento, com `qtd` positiva na entrada e negativa na saída, mais `saldo_apos`, `custo_unit`, `doc` e `venda_id`. Os dois índices são dessa tabela. `mov_prod(produto_id, ts)` atende o histórico de um produto. `mov_ts(ts)` atende o painel, que soma venda, saída e perda dos últimos 7 dias. Os `ts` são ISO 8601 vindos de `datetime.now().isoformat(timespec="seconds")`, e nesse formato a ordem alfabética coincide com a cronológica, por isso `ts >= ?` funciona num índice de texto. A `ficha` liga prato e produto com chave `(prato_id, produto_id)` e guarda a quantidade em ml, g ou un. Na leitura ela vira $q_{estoque} = q_{ficha}/\text{conteudo}$, e o endpoint de pratos calcula quantas unidades ainda dá para fazer pelo mínimo de $\lfloor \max(\text{saldo}_i,0)/q_{estoque,i} \rfloor$ entre os insumos. Toda conexão aberta por `banco()` roda `PRAGMA foreign_keys=ON`. No SQLite essa verificação vem desligada e vale por conexão (teoria).\
+O que ficou fraco: `movimentos.tipo` não tem `CHECK`, e a validação existe só em `mover()`, então um `INSERT` feito por fora passa qualquer texto. `vendas.prato_id`, `contagens` e `contagem_itens` não têm chave estrangeira. Nas vendas, o painel usa `LEFT JOIN pratos` com `COALESCE(pr.nome, v.descricao)`, e quando o cardápio de teste foi trocado pelo definitivo, o histórico dos pratos apagados continuou no banco. Quantidades e valores estão em `REAL`, arredondados para 4 e 2 casas no código. `vendas` não tem índice em `ts`, apesar de o painel filtrar por data, e o próximo passo é um `CREATE INDEX` ali. A coluna `componente` entrou depois via `PRAGMA table_info` e `ALTER TABLE`. Essa migração manual funciona para uma coluna, mas com mais mudanças vai precisar de controle de versão do esquema.
+
+---
+`#SQLite` `#DataModeling` `#Python` `#FastAPI` `#Database`

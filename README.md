@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**34 posts** em **9 projetos**. Também publicados no LinkedIn.
+**35 posts** em **9 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-16 · **Sistema de estoque e cardápio** · [Esquema do banco: 9 tabelas e 2 índices para estoque, cardápio, vendas e inventário](posts/2026/12/2026-12-16-esquema-do-banco-9-tabelas-e-2-indices-para-estoque-cardapio.md)
 - 2026-12-15 · **Dragon** · [Build de imagem Docker que derrubou o servidor por 10 minutos](posts/2026/12/2026-12-15-build-de-imagem-docker-que-derrubou-o-servidor-por-10-minuto.md)
 - 2026-12-14 · **Launcher para Smart TV** · [Na LG o Home retoma a tela: vigia que tenta de novo a cada 1,5 s](posts/2026/12/2026-12-14-na-lg-o-home-retoma-a-tela-vigia-que-tenta-de-novo-a-cada-1-.md)
 - 2026-12-13 · **Sukuna** · [App Android em WebView com a mesma origem dentro e fora de casa](posts/2026/12/2026-12-13-app-android-em-webview-que-mantem-a-mesma-origem-dentro-e-fo.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-09 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [PWM de velocidade com NE555 astável e potenciômetro de 10 kΩ](posts/2026/12/2026-12-09-pwm-de-velocidade-com-ne555-astavel-e-potenciometro-de-10-k.md)
 - 2026-12-08 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Orçamento de potência do push-pull em 12 V e 8 Ω](posts/2026/12/2026-12-08-orcamento-de-potencia-do-push-pull-em-12-v-e-8.md)
 - 2026-12-07 · **Dragon** · [separar-artistas.py: regravar tags de FLAC com mutagen sem tocar no áudio](posts/2026/12/2026-12-07-separar-artistas-py-regravar-tags-de-flac-com-mutagen-sem-to.md)
-- 2026-12-06 · **Launcher para Smart TV** · [Fundos que pesavam a GPU: só o ativo visível e nenhuma animação contínua](posts/2026/12/2026-12-06-fundos-que-pesavam-a-gpu-so-o-ativo-visivel-e-nenhuma-animac.md)
 
 ## Por projeto
 
@@ -72,6 +72,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - [Do cardápio impresso ao banco: 133 itens, 12 seções e faixas de código PDV](posts/2026/11/2026-11-29-do-cardapio-impresso-ao-banco-133-itens-12-secoes-e-faixas-d.md) · 2026-11-29
 - [Webhook de vendas com X-Token e idempotência por ref](posts/2026/12/2026-12-04-webhook-de-vendas-com-token-e-idempotencia-por-referencia.md) · 2026-12-04
 - [Conciliação de estoque: saldo teórico contra contagem física, com desvio em % e em R$](posts/2026/12/2026-12-10-conciliacao-de-estoque-saldo-teorico-contra-contagem-fisica-.md) · 2026-12-10
+- [Esquema do banco: 9 tabelas e 2 índices para estoque, cardápio, vendas e inventário](posts/2026/12/2026-12-16-esquema-do-banco-9-tabelas-e-2-indices-para-estoque-cardapio.md) · 2026-12-16
 
 ### Sukuna
 

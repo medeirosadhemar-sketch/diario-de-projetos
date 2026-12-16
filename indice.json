@@ -202,5 +202,11 @@
     "titulo": "Build de imagem Docker que derrubou o servidor por 10 minutos",
     "projeto": "Dragon",
     "caminho": "posts/2026/12/2026-12-15-build-de-imagem-docker-que-derrubou-o-servidor-por-10-minuto.md"
+  },
+  {
+    "data": "2026-12-16",
+    "titulo": "Esquema do banco: 9 tabelas e 2 índices para estoque, cardápio, vendas e inventário",
+    "projeto": "Sistema de estoque e cardápio",
+    "caminho": "posts/2026/12/2026-12-16-esquema-do-banco-9-tabelas-e-2-indices-para-estoque-cardapio.md"
   }
 ]
