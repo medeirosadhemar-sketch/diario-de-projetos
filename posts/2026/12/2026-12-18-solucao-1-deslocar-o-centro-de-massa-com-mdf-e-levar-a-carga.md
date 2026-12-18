@@ -1,0 +1,16 @@
+# Solução 1: MDF na base e na peça 3 desloca o centro de massa e leva a carga de 50 g para 170–180 g
+
+**Projeto:** Braço hidráulico de papelão (banca do 1º módulo) · **Data:** 18/12/2026 · **Série:** parte 15
+
+[▶ Ver a animação](../../../videos/banca-1-arte-engenharia-015-solucao-1-deslocar-o-centro-de-massa-com-mdf-e-levar-a-carga.mp4)
+
+![Carga na garra em que a base começa a descolar, antes e depois do MDF](../../../imagens/ilustracao-banca-1-arte-engenharia-015-solucao-1-deslocar-o-centro-de-massa-com-mdf-e-levar-a-carga.png)
+
+![Estrutura do projeto com a parte deste post em destaque: Solução 1: MDF na base e na peça 3 desloca o centro de massa e leva a carga de 50 g para 170–180 g](../../../imagens/banca-1-arte-engenharia-015-solucao-1-deslocar-o-centro-de-massa-com-mdf-e-levar-a-carga.png)
+
+O braço hidráulico de papelão que montamos no grupo tombava muito antes de qualquer junta romper. Ele é cortado a laser, e as quatro juntas (base, peça 3 → peça 2, peça 2 → peça 1 e garra) giram com pares de seringas de 12 ml ligadas por mangueira com água. Na posição padrão, com a peça 2 a 10° e a peça 1 na horizontal, a base descolava com cerca de 50 g na garra. Na posição crítica, com a peça 2 a cerca de 50° e a peça 1 a cerca de 46°, eram uns 10 g. Da análise das falhas saíram duas variáveis, a posição do centro de massa e o comprimento da base, e testamos cada uma numa solução separada. Esta é a primeira, que mexe só no centro de massa.\
+Pela estática de corpo rígido (teoria, o relatório não usa a fórmula fechada), o braço fica de pé enquanto a projeção de $R = \sum m_i x_i / \sum m_i$ cai dentro da base. Isolando a carga sai $m_c^{max} = M(x_b - x_M)/(x_c - x_b)$, que cresce com mais massa $M$ e com $x_M$ mais para dentro da base. Por isso a base e o par de peças 3 saíram do papelão para MDF, e a peça 3 passou de um trapézio de 40/70 mm para 44/77 mm. As pinças da garra e as peças 11 envergavam com carga ou com o acionamento da seringa, e viraram palito de sorvete com as mesmas medidas. Depois disso nenhuma peça deformou. Para recalcular o centro de massa repetimos o procedimento do original: centroides pela função de centro geométrico do AutoCAD, coordenadas lidas com o comando `ID`, cada seringa dividida em cilindro com água e resto (cilindro vazio e êmbolo), e os produtos $m_i x_i$ numa planilha com as densidades do MDF e do palito. Nas projeções sem carga, ele ficou mais perto do centro da base nas duas posições.\
+Na posição padrão a base começou a descolar com uns 170 g, e 180 g ficou como carga máxima sem descolar. A faixa vem de termos achado o limite subindo o peso aos poucos. No diagrama de corpo livre, a reação na base foi de 1848,86 mN (com 60 g) para 5,28 N (com 180 g), e o momento foi de 153,56 para 389,96 mN·m. Esse $F_b$ inclui a massa que o MDF acrescentou. Na posição crítica o limite foi de 10 g para 75 g, mas a geometria mudou: enchemos cada circuito com 16 ml, 12 ml numa seringa e 4 ml na outra, que ficam na mangueira, e os ângulos máximos cresceram cerca de 10°. O braço continua tombando, só que com mais carga, e o atrito das pinças para objetos lisos ficou fora desta etapa. A solução 2, que alonga a base, vem no próximo post.
+
+---
+`#EngenhariaMecanica` `#CentroDeMassa` `#Estatica` `#CDIO` `#Prototipagem`

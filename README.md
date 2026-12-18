@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**36 posts** em **9 projetos**. Também publicados no LinkedIn.
+**37 posts** em **9 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-18 · **Braço hidráulico de papelão (banca do 1º módulo)** · [Solução 1: MDF na base e na peça 3 desloca o centro de massa e leva a carga de 50 g para 170–180 g](posts/2026/12/2026-12-18-solucao-1-deslocar-o-centro-de-massa-com-mdf-e-levar-a-carga.md)
 - 2026-12-17 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Potência no alto-falante: 0,593 W medidos contra 0,83 W simulados](posts/2026/12/2026-12-17-potencia-medida-no-alto-falante-0-593-w-contra-0-83-w-simula.md)
 - 2026-12-16 · **Sistema de estoque e cardápio** · [Esquema do banco: 9 tabelas e 2 índices para estoque, cardápio, vendas e inventário](posts/2026/12/2026-12-16-esquema-do-banco-9-tabelas-e-2-indices-para-estoque-cardapio.md)
 - 2026-12-15 · **Dragon** · [Build de imagem Docker que derrubou o servidor por 10 minutos](posts/2026/12/2026-12-15-build-de-imagem-docker-que-derrubou-o-servidor-por-10-minuto.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-11 · **Braço de papelão com motores CC (banca do 2º módulo)** · [Redução 84:15: de 23 RPM no motor para cerca de 4,1 RPM na base](posts/2026/12/2026-12-11-reducao-84-15-de-23-rpm-no-motor-para-cerca-de-4-1-rpm-na-ba.md)
 - 2026-12-10 · **Sistema de estoque e cardápio** · [Conciliação de estoque: saldo teórico contra contagem física, com desvio em % e em R$](posts/2026/12/2026-12-10-conciliacao-de-estoque-saldo-teorico-contra-contagem-fisica-.md)
 - 2026-12-09 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [PWM de velocidade com NE555 astável e potenciômetro de 10 kΩ](posts/2026/12/2026-12-09-pwm-de-velocidade-com-ne555-astavel-e-potenciometro-de-10-k.md)
-- 2026-12-08 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Orçamento de potência do push-pull em 12 V e 8 Ω](posts/2026/12/2026-12-08-orcamento-de-potencia-do-push-pull-em-12-v-e-8.md)
 
 ## Por projeto
 
@@ -34,6 +34,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 ### Braço hidráulico de papelão (banca do 1º módulo)
 
 - [Diagrama de corpo livre do braço hidráulico: reação e momento na base](posts/2026/12/2026-12-01-diagrama-de-corpo-livre-e-reacao-na-base-1848-86-mn-e-153-56.md) · 2026-12-01
+- [Solução 1: MDF na base e na peça 3 desloca o centro de massa e leva a carga de 50 g para 170–180 g](posts/2026/12/2026-12-18-solucao-1-deslocar-o-centro-de-massa-com-mdf-e-levar-a-carga.md) · 2026-12-18
 
 ### Carrinho seguidor de linha sem microcontrolador (banca)
 

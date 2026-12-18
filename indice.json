@@ -214,5 +214,11 @@
     "titulo": "Potência no alto-falante: 0,593 W medidos contra 0,83 W simulados",
     "projeto": "Amplificador classe AB com equalizador de três bandas (banca)",
     "caminho": "posts/2026/12/2026-12-17-potencia-medida-no-alto-falante-0-593-w-contra-0-83-w-simula.md"
+  },
+  {
+    "data": "2026-12-18",
+    "titulo": "Solução 1: MDF na base e na peça 3 desloca o centro de massa e leva a carga de 50 g para 170–180 g",
+    "projeto": "Braço hidráulico de papelão (banca do 1º módulo)",
+    "caminho": "posts/2026/12/2026-12-18-solucao-1-deslocar-o-centro-de-massa-com-mdf-e-levar-a-carga.md"
   }
 ]
