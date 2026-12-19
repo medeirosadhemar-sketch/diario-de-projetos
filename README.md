@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**37 posts** em **9 projetos**. Também publicados no LinkedIn.
+**38 posts** em **9 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-19 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [Seguidor de linha com duas portas: MELC = SE'·PWM e MDLC = SD'·PWM](posts/2026/12/2026-12-19-seguidor-de-linha-com-duas-portas-melc-se-pwm-e-mdlc-sd-pwm.md)
 - 2026-12-18 · **Braço hidráulico de papelão (banca do 1º módulo)** · [Solução 1: MDF na base e na peça 3 desloca o centro de massa e leva a carga de 50 g para 170–180 g](posts/2026/12/2026-12-18-solucao-1-deslocar-o-centro-de-massa-com-mdf-e-levar-a-carga.md)
 - 2026-12-17 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Potência no alto-falante: 0,593 W medidos contra 0,83 W simulados](posts/2026/12/2026-12-17-potencia-medida-no-alto-falante-0-593-w-contra-0-83-w-simula.md)
 - 2026-12-16 · **Sistema de estoque e cardápio** · [Esquema do banco: 9 tabelas e 2 índices para estoque, cardápio, vendas e inventário](posts/2026/12/2026-12-16-esquema-do-banco-9-tabelas-e-2-indices-para-estoque-cardapio.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-12 · **Gerador de documentos com IA** · [Gerador de documentos: cinco skills encadeadas sobre a skill docx](posts/2026/12/2026-12-12-gerador-de-documentos-cinco-skills-encadeadas-sobre-a-skill-.md)
 - 2026-12-11 · **Braço de papelão com motores CC (banca do 2º módulo)** · [Redução 84:15: de 23 RPM no motor para cerca de 4,1 RPM na base](posts/2026/12/2026-12-11-reducao-84-15-de-23-rpm-no-motor-para-cerca-de-4-1-rpm-na-ba.md)
 - 2026-12-10 · **Sistema de estoque e cardápio** · [Conciliação de estoque: saldo teórico contra contagem física, com desvio em % e em R$](posts/2026/12/2026-12-10-conciliacao-de-estoque-saldo-teorico-contra-contagem-fisica-.md)
-- 2026-12-09 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [PWM de velocidade com NE555 astável e potenciômetro de 10 kΩ](posts/2026/12/2026-12-09-pwm-de-velocidade-com-ne555-astavel-e-potenciometro-de-10-k.md)
 
 ## Por projeto
 
@@ -41,6 +41,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - [Carrinho seguidor de linha com 11 circuitos discretos e nenhum microcontrolador](posts/2026/11/2026-11-21-carrinho-seguidor-de-linha-com-11-circuitos-discretos-e-nenh.md) · 2026-11-21
 - [Dois barramentos: LM117 em 8,45 V para os motores e 7805 em 5 V para a lógica](posts/2026/12/2026-12-03-dois-barramentos-lm117-em-8-45-v-para-os-motores-e-7805-em-5.md) · 2026-12-03
 - [PWM de velocidade com NE555 astável e potenciômetro de 10 kΩ](posts/2026/12/2026-12-09-pwm-de-velocidade-com-ne555-astavel-e-potenciometro-de-10-k.md) · 2026-12-09
+- [Seguidor de linha com duas portas: MELC = SE'·PWM e MDLC = SD'·PWM](posts/2026/12/2026-12-19-seguidor-de-linha-com-duas-portas-melc-se-pwm-e-mdlc-sd-pwm.md) · 2026-12-19
 
 ### Dragon
 

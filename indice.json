@@ -220,5 +220,11 @@
     "titulo": "Solução 1: MDF na base e na peça 3 desloca o centro de massa e leva a carga de 50 g para 170–180 g",
     "projeto": "Braço hidráulico de papelão (banca do 1º módulo)",
     "caminho": "posts/2026/12/2026-12-18-solucao-1-deslocar-o-centro-de-massa-com-mdf-e-levar-a-carga.md"
+  },
+  {
+    "data": "2026-12-19",
+    "titulo": "Seguidor de linha com duas portas: MELC = SE'·PWM e MDLC = SD'·PWM",
+    "projeto": "Carrinho seguidor de linha sem microcontrolador (banca)",
+    "caminho": "posts/2026/12/2026-12-19-seguidor-de-linha-com-duas-portas-melc-se-pwm-e-mdlc-sd-pwm.md"
   }
 ]
