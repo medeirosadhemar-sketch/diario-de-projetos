@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**38 posts** em **9 projetos**. Também publicados no LinkedIn.
+**39 posts** em **9 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-20 · **Sukuna** · [9 títulos que viraram a palavra título e foram fixados pelo IMDb](posts/2026/12/2026-12-20-9-titulos-que-viraram-a-palavra-titulo-e-foram-fixados-pelo-.md)
 - 2026-12-19 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [Seguidor de linha com duas portas: MELC = SE'·PWM e MDLC = SD'·PWM](posts/2026/12/2026-12-19-seguidor-de-linha-com-duas-portas-melc-se-pwm-e-mdlc-sd-pwm.md)
 - 2026-12-18 · **Braço hidráulico de papelão (banca do 1º módulo)** · [Solução 1: MDF na base e na peça 3 desloca o centro de massa e leva a carga de 50 g para 170–180 g](posts/2026/12/2026-12-18-solucao-1-deslocar-o-centro-de-massa-com-mdf-e-levar-a-carga.md)
 - 2026-12-17 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Potência no alto-falante: 0,593 W medidos contra 0,83 W simulados](posts/2026/12/2026-12-17-potencia-medida-no-alto-falante-0-593-w-contra-0-83-w-simula.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-13 · **Sukuna** · [App Android em WebView com a mesma origem dentro e fora de casa](posts/2026/12/2026-12-13-app-android-em-webview-que-mantem-a-mesma-origem-dentro-e-fo.md)
 - 2026-12-12 · **Gerador de documentos com IA** · [Gerador de documentos: cinco skills encadeadas sobre a skill docx](posts/2026/12/2026-12-12-gerador-de-documentos-cinco-skills-encadeadas-sobre-a-skill-.md)
 - 2026-12-11 · **Braço de papelão com motores CC (banca do 2º módulo)** · [Redução 84:15: de 23 RPM no motor para cerca de 4,1 RPM na base](posts/2026/12/2026-12-11-reducao-84-15-de-23-rpm-no-motor-para-cerca-de-4-1-rpm-na-ba.md)
-- 2026-12-10 · **Sistema de estoque e cardápio** · [Conciliação de estoque: saldo teórico contra contagem física, com desvio em % e em R$](posts/2026/12/2026-12-10-conciliacao-de-estoque-saldo-teorico-contra-contagem-fisica-.md)
 
 ## Por projeto
 
@@ -83,3 +83,4 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - [Selecionando 1000 títulos com a nota ponderada do Top 250 do IMDb](posts/2026/11/2026-11-26-selecionando-1000-titulos-com-a-nota-ponderada-do-top-250-do.md) · 2026-11-26
 - [Cartazes de 13 MB para 1,3 MB e grade que carrega 60 por vez](posts/2026/12/2026-12-05-cartazes-de-13-mb-para-1-3-mb-e-grade-que-carrega-60-por-vez.md) · 2026-12-05
 - [App Android em WebView com a mesma origem dentro e fora de casa](posts/2026/12/2026-12-13-app-android-em-webview-que-mantem-a-mesma-origem-dentro-e-fo.md) · 2026-12-13
+- [9 títulos que viraram a palavra título e foram fixados pelo IMDb](posts/2026/12/2026-12-20-9-titulos-que-viraram-a-palavra-titulo-e-foram-fixados-pelo-.md) · 2026-12-20
