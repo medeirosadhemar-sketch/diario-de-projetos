@@ -1,0 +1,16 @@
+# Estoque como livro de movimentos: saldo no produto e saldo_apos em cada lançamento
+
+**Projeto:** Sistema de estoque e cardápio · **Data:** 21/12/2026 · **Série:** parte 3
+
+[▶ Ver a animação](../../../videos/estoque-codigo-003-estoque-como-livro-de-movimentos-saldo-no-produto-e-saldo-ap.mp4)
+
+![Todo lançamento passa por mover() antes de mexer no saldo](../../../imagens/ilustracao-estoque-codigo-003-estoque-como-livro-de-movimentos-saldo-no-produto-e-saldo-ap.png)
+
+![Estrutura do projeto com a parte deste post em destaque: Estoque como livro de movimentos: saldo no produto e saldo_apos em cada lançamento](../../../imagens/estoque-codigo-003-estoque-como-livro-de-movimentos-saldo-no-produto-e-saldo-ap.png)
+
+Neste sistema de estoque e cardápio para uma lanchonete, com backend em FastAPI + SQLite, todo lançamento que altera estoque passa pela função `mover()` em `app/app.py`. Ela recebe a conexão de quem chama e confere se o tipo está em `TIPOS`, que tem 7 valores (`entrada`, `saida`, `perda`, `ajuste`, `venda`, `contagem`, `estorno`). Se não estiver, devolve HTTP 400. Depois lê `saldo` e `custo_medio` do produto e devolve 404 se ele não existir. Aí calcula `novo = round(saldo + qtd, 4)`, com a quantidade chegando com sinal (positiva entra, negativa sai). Faz o `UPDATE` em `produtos` e grava em `movimentos` uma linha com `saldo_apos = novo`. A função não faz commit. Quem faz é o gerenciador de contexto `banco()`, que chama `con.commit()` depois do `yield`. Se uma exceção sobe dentro do `with`, o commit não roda e a conexão fecha no `finally`, então o `UPDATE` e o `INSERT` do mesmo lançamento ficam juntos ou não ficam.\
+No código que tenho, os endpoints que alteram estoque passam todos por `mover()`: `POST /api/movimentos`, `POST /api/lote` (um laço com os lançamentos de uma sessão de bipagem), `POST /api/movimentos/{mid}/estornar` e `POST /api/contagens/{cid}/fechar`. O `PUT /api/produtos/{pid}` só aceita `CAMPOS_PRODUTO`, e `saldo` não está lá. Correção vira linha nova. O estorno procura um movimento `estorno` com `doc` igual a `estorno #{mid}` e devolve 409 se achar; se não achar, chama `mover()` com `-m["qtd"]`. Na contagem, `dif = round(contado - saldo, 4)` vira movimento `contagem` quando não é zero. A opção Corrigir saldo do `app.js` manda `q - p.saldo` como `ajuste`. Para ler, `ver_produto()` faz `ORDER BY id DESC LIMIT 60`, e a gaveta mostra `m.saldo_apos` direto, sem acumular nada no front. Pelo código dá para deduzir que $\text{saldo\_apos}_n = \text{round}(\text{saldo\_apos}_{n-1} + \text{qtd}_n, 4)$, mas o sistema não verifica isso.\
+O problema é que o saldo fica copiado em `produtos.saldo` e em `movimentos.saldo_apos`, e não há rotina que refaça a soma e compare. Uma escrita direta no banco, fora de `mover()`, quebraria a relação sem aviso. A gaveta mostra só 60 linhas; para mais, existe `GET /api/movimentos`, com `dias` (padrão 30) e `limite` (padrão 300). Outra coisa: `mover()` aceita um `ts` explícito, mas a ordem é por `id`. Um lançamento retroativo fica com `saldo_apos` na ordem de gravação, não na cronológica. E o `round(..., 4)` é aplicado a cada passo, então o saldo final sai de uma sequência de arredondamentos, não de uma soma única.
+
+---
+`#Python` `#FastAPI` `#SQLite` `#BackendDevelopment` `#DatabaseDesign`

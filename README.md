@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**39 posts** em **9 projetos**. Também publicados no LinkedIn.
+**40 posts** em **9 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-21 · **Sistema de estoque e cardápio** · [Estoque como livro de movimentos: saldo no produto e saldo_apos em cada lançamento](posts/2026/12/2026-12-21-estoque-como-livro-de-movimentos-saldo-no-produto-e-saldo-ap.md)
 - 2026-12-20 · **Sukuna** · [9 títulos que viraram a palavra título e foram fixados pelo IMDb](posts/2026/12/2026-12-20-9-titulos-que-viraram-a-palavra-titulo-e-foram-fixados-pelo-.md)
 - 2026-12-19 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [Seguidor de linha com duas portas: MELC = SE'·PWM e MDLC = SD'·PWM](posts/2026/12/2026-12-19-seguidor-de-linha-com-duas-portas-melc-se-pwm-e-mdlc-sd-pwm.md)
 - 2026-12-18 · **Braço hidráulico de papelão (banca do 1º módulo)** · [Solução 1: MDF na base e na peça 3 desloca o centro de massa e leva a carga de 50 g para 170–180 g](posts/2026/12/2026-12-18-solucao-1-deslocar-o-centro-de-massa-com-mdf-e-levar-a-carga.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-14 · **Launcher para Smart TV** · [Na LG o Home retoma a tela: vigia que tenta de novo a cada 1,5 s](posts/2026/12/2026-12-14-na-lg-o-home-retoma-a-tela-vigia-que-tenta-de-novo-a-cada-1-.md)
 - 2026-12-13 · **Sukuna** · [App Android em WebView com a mesma origem dentro e fora de casa](posts/2026/12/2026-12-13-app-android-em-webview-que-mantem-a-mesma-origem-dentro-e-fo.md)
 - 2026-12-12 · **Gerador de documentos com IA** · [Gerador de documentos: cinco skills encadeadas sobre a skill docx](posts/2026/12/2026-12-12-gerador-de-documentos-cinco-skills-encadeadas-sobre-a-skill-.md)
-- 2026-12-11 · **Braço de papelão com motores CC (banca do 2º módulo)** · [Redução 84:15: de 23 RPM no motor para cerca de 4,1 RPM na base](posts/2026/12/2026-12-11-reducao-84-15-de-23-rpm-no-motor-para-cerca-de-4-1-rpm-na-ba.md)
 
 ## Por projeto
 
@@ -76,6 +76,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - [Webhook de vendas com X-Token e idempotência por ref](posts/2026/12/2026-12-04-webhook-de-vendas-com-token-e-idempotencia-por-referencia.md) · 2026-12-04
 - [Conciliação de estoque: saldo teórico contra contagem física, com desvio em % e em R$](posts/2026/12/2026-12-10-conciliacao-de-estoque-saldo-teorico-contra-contagem-fisica-.md) · 2026-12-10
 - [Esquema do banco: 9 tabelas e 2 índices para estoque, cardápio, vendas e inventário](posts/2026/12/2026-12-16-esquema-do-banco-9-tabelas-e-2-indices-para-estoque-cardapio.md) · 2026-12-16
+- [Estoque como livro de movimentos: saldo no produto e saldo_apos em cada lançamento](posts/2026/12/2026-12-21-estoque-como-livro-de-movimentos-saldo-no-produto-e-saldo-ap.md) · 2026-12-21
 
 ### Sukuna
 
