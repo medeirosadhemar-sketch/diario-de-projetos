@@ -238,5 +238,11 @@
     "titulo": "Estoque como livro de movimentos: saldo no produto e saldo_apos em cada lançamento",
     "projeto": "Sistema de estoque e cardápio",
     "caminho": "posts/2026/12/2026-12-21-estoque-como-livro-de-movimentos-saldo-no-produto-e-saldo-ap.md"
+  },
+  {
+    "data": "2026-12-22",
+    "titulo": "Renovação automática da sessão de Developer Mode na LG (webOS)",
+    "projeto": "Launcher para Smart TV",
+    "caminho": "posts/2026/12/2026-12-22-renovacao-automatica-da-sessao-de-developer-mode-da-lg.md"
   }
 ]
