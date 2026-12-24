@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**42 posts** em **9 projetos**. Também publicados no LinkedIn.
+**43 posts** em **9 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-24 · **Sistema de estoque e cardápio** · [Custo médio ponderado no momento da entrada](posts/2026/12/2026-12-24-custo-medio-ponderado-no-momento-da-entrada.md)
 - 2026-12-23 · **Dragon** · [Paleta por gênero contra daltonismo: quando 8 cores são demais](posts/2026/12/2026-12-23-paleta-por-genero-validada-contra-daltonismo-quando-8-cores-.md)
 - 2026-12-22 · **Launcher para Smart TV** · [Renovação automática da sessão de Developer Mode na LG (webOS)](posts/2026/12/2026-12-22-renovacao-automatica-da-sessao-de-developer-mode-da-lg.md)
 - 2026-12-21 · **Sistema de estoque e cardápio** · [Estoque como livro de movimentos: saldo no produto e saldo_apos em cada lançamento](posts/2026/12/2026-12-21-estoque-como-livro-de-movimentos-saldo-no-produto-e-saldo-ap.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-17 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Potência no alto-falante: 0,593 W medidos contra 0,83 W simulados](posts/2026/12/2026-12-17-potencia-medida-no-alto-falante-0-593-w-contra-0-83-w-simula.md)
 - 2026-12-16 · **Sistema de estoque e cardápio** · [Esquema do banco: 9 tabelas e 2 índices para estoque, cardápio, vendas e inventário](posts/2026/12/2026-12-16-esquema-do-banco-9-tabelas-e-2-indices-para-estoque-cardapio.md)
 - 2026-12-15 · **Dragon** · [Build de imagem Docker que derrubou o servidor por 10 minutos](posts/2026/12/2026-12-15-build-de-imagem-docker-que-derrubou-o-servidor-por-10-minuto.md)
-- 2026-12-14 · **Launcher para Smart TV** · [Na LG o Home retoma a tela: vigia que tenta de novo a cada 1,5 s](posts/2026/12/2026-12-14-na-lg-o-home-retoma-a-tela-vigia-que-tenta-de-novo-a-cada-1-.md)
 
 ## Por projeto
 
@@ -79,6 +79,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - [Conciliação de estoque: saldo teórico contra contagem física, com desvio em % e em R$](posts/2026/12/2026-12-10-conciliacao-de-estoque-saldo-teorico-contra-contagem-fisica-.md) · 2026-12-10
 - [Esquema do banco: 9 tabelas e 2 índices para estoque, cardápio, vendas e inventário](posts/2026/12/2026-12-16-esquema-do-banco-9-tabelas-e-2-indices-para-estoque-cardapio.md) · 2026-12-16
 - [Estoque como livro de movimentos: saldo no produto e saldo_apos em cada lançamento](posts/2026/12/2026-12-21-estoque-como-livro-de-movimentos-saldo-no-produto-e-saldo-ap.md) · 2026-12-21
+- [Custo médio ponderado no momento da entrada](posts/2026/12/2026-12-24-custo-medio-ponderado-no-momento-da-entrada.md) · 2026-12-24
 
 ### Sukuna
 
