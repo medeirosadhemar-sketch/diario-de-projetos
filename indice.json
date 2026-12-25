@@ -256,5 +256,11 @@
     "titulo": "Custo médio ponderado no momento da entrada",
     "projeto": "Sistema de estoque e cardápio",
     "caminho": "posts/2026/12/2026-12-24-custo-medio-ponderado-no-momento-da-entrada.md"
+  },
+  {
+    "data": "2026-12-25",
+    "titulo": "Motor de identidade multifonte em Python puro: módulos, evidências e catálogo intocado",
+    "projeto": "Sukuna",
+    "caminho": "posts/2026/12/2026-12-25-arquitetura-do-motor-de-identidade-multifonte-em-python-puro.md"
   }
 ]
