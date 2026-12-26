@@ -262,5 +262,11 @@
     "titulo": "Motor de identidade multifonte em Python puro: módulos, evidências e catálogo intocado",
     "projeto": "Sukuna",
     "caminho": "posts/2026/12/2026-12-25-arquitetura-do-motor-de-identidade-multifonte-em-python-puro.md"
+  },
+  {
+    "data": "2026-12-26",
+    "titulo": "Excitador BC548 com V_CE perto de zero: saída ceifando a 0,2 V de pico",
+    "projeto": "Amplificador classe AB com equalizador de três bandas (banca)",
+    "caminho": "posts/2026/12/2026-12-26-problema-encontrado-v-ce-do-excitador-perto-de-zero-e-saida-.md"
   }
 ]

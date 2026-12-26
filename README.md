@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**44 posts** em **9 projetos**. Também publicados no LinkedIn.
+**45 posts** em **9 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-26 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Excitador BC548 com V_CE perto de zero: saída ceifando a 0,2 V de pico](posts/2026/12/2026-12-26-problema-encontrado-v-ce-do-excitador-perto-de-zero-e-saida-.md)
 - 2026-12-25 · **Sukuna** · [Motor de identidade multifonte em Python puro: módulos, evidências e catálogo intocado](posts/2026/12/2026-12-25-arquitetura-do-motor-de-identidade-multifonte-em-python-puro.md)
 - 2026-12-24 · **Sistema de estoque e cardápio** · [Custo médio ponderado no momento da entrada](posts/2026/12/2026-12-24-custo-medio-ponderado-no-momento-da-entrada.md)
 - 2026-12-23 · **Dragon** · [Paleta por gênero contra daltonismo: quando 8 cores são demais](posts/2026/12/2026-12-23-paleta-por-genero-validada-contra-daltonismo-quando-8-cores-.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-19 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [Seguidor de linha com duas portas: MELC = SE'·PWM e MDLC = SD'·PWM](posts/2026/12/2026-12-19-seguidor-de-linha-com-duas-portas-melc-se-pwm-e-mdlc-sd-pwm.md)
 - 2026-12-18 · **Braço hidráulico de papelão (banca do 1º módulo)** · [Solução 1: MDF na base e na peça 3 desloca o centro de massa e leva a carga de 50 g para 170–180 g](posts/2026/12/2026-12-18-solucao-1-deslocar-o-centro-de-massa-com-mdf-e-levar-a-carga.md)
 - 2026-12-17 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Potência no alto-falante: 0,593 W medidos contra 0,83 W simulados](posts/2026/12/2026-12-17-potencia-medida-no-alto-falante-0-593-w-contra-0-83-w-simula.md)
-- 2026-12-16 · **Sistema de estoque e cardápio** · [Esquema do banco: 9 tabelas e 2 índices para estoque, cardápio, vendas e inventário](posts/2026/12/2026-12-16-esquema-do-banco-9-tabelas-e-2-indices-para-estoque-cardapio.md)
 
 ## Por projeto
 
@@ -25,6 +25,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - [Polarização do push-pull Darlington: de 204 Ω para 2,3 kΩ](posts/2026/11/2026-11-30-revisao-do-criterio-de-polarizacao-de-204-para-2-3-k-com-tra.md) · 2026-11-30
 - [Orçamento de potência do push-pull em 12 V e 8 Ω](posts/2026/12/2026-12-08-orcamento-de-potencia-do-push-pull-em-12-v-e-8.md) · 2026-12-08
 - [Potência no alto-falante: 0,593 W medidos contra 0,83 W simulados](posts/2026/12/2026-12-17-potencia-medida-no-alto-falante-0-593-w-contra-0-83-w-simula.md) · 2026-12-17
+- [Excitador BC548 com V_CE perto de zero: saída ceifando a 0,2 V de pico](posts/2026/12/2026-12-26-problema-encontrado-v-ce-do-excitador-perto-de-zero-e-saida-.md) · 2026-12-26
 
 ### Braço de papelão com motores CC (banca do 2º módulo)
 
