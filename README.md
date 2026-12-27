@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**45 posts** em **9 projetos**. Também publicados no LinkedIn.
+**46 posts** em **9 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-27 · **Braço de papelão com motores CC (banca do 2º módulo)** · [Engrenagem de acrílico cortada a laser para o eixo achatado do micromotor](posts/2026/12/2026-12-27-engrenagem-sob-medida-em-acrilico-cortado-a-laser-para-o-eix.md)
 - 2026-12-26 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Excitador BC548 com V_CE perto de zero: saída ceifando a 0,2 V de pico](posts/2026/12/2026-12-26-problema-encontrado-v-ce-do-excitador-perto-de-zero-e-saida-.md)
 - 2026-12-25 · **Sukuna** · [Motor de identidade multifonte em Python puro: módulos, evidências e catálogo intocado](posts/2026/12/2026-12-25-arquitetura-do-motor-de-identidade-multifonte-em-python-puro.md)
 - 2026-12-24 · **Sistema de estoque e cardápio** · [Custo médio ponderado no momento da entrada](posts/2026/12/2026-12-24-custo-medio-ponderado-no-momento-da-entrada.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-20 · **Sukuna** · [9 títulos que viraram a palavra título e foram fixados pelo IMDb](posts/2026/12/2026-12-20-9-titulos-que-viraram-a-palavra-titulo-e-foram-fixados-pelo-.md)
 - 2026-12-19 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [Seguidor de linha com duas portas: MELC = SE'·PWM e MDLC = SD'·PWM](posts/2026/12/2026-12-19-seguidor-de-linha-com-duas-portas-melc-se-pwm-e-mdlc-sd-pwm.md)
 - 2026-12-18 · **Braço hidráulico de papelão (banca do 1º módulo)** · [Solução 1: MDF na base e na peça 3 desloca o centro de massa e leva a carga de 50 g para 170–180 g](posts/2026/12/2026-12-18-solucao-1-deslocar-o-centro-de-massa-com-mdf-e-levar-a-carga.md)
-- 2026-12-17 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Potência no alto-falante: 0,593 W medidos contra 0,83 W simulados](posts/2026/12/2026-12-17-potencia-medida-no-alto-falante-0-593-w-contra-0-83-w-simula.md)
 
 ## Por projeto
 
@@ -31,6 +31,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 
 - [Base giratória com motor CC num braço de papelão que era movido por seringas](posts/2026/11/2026-11-24-trocando-o-acionamento-hidraulico-de-um-braco-de-papelao-por.md) · 2026-11-24
 - [Redução 84:15: de 23 RPM no motor para cerca de 4,1 RPM na base](posts/2026/12/2026-12-11-reducao-84-15-de-23-rpm-no-motor-para-cerca-de-4-1-rpm-na-ba.md) · 2026-12-11
+- [Engrenagem de acrílico cortada a laser para o eixo achatado do micromotor](posts/2026/12/2026-12-27-engrenagem-sob-medida-em-acrilico-cortado-a-laser-para-o-eix.md) · 2026-12-27
 
 ### Braço hidráulico de papelão (banca do 1º módulo)
 
