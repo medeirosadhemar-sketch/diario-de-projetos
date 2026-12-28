@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**46 posts** em **9 projetos**. Também publicados no LinkedIn.
+**47 posts** em **10 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-28 · **Extensão GNOME de área de transferência** · [Por que um histórico da área de transferência no Wayland precisa rodar dentro do GNOME Shell](posts/2026/12/2026-12-28-por-que-um-historico-da-area-de-transferencia-no-wayland-pre.md)
 - 2026-12-27 · **Braço de papelão com motores CC (banca do 2º módulo)** · [Engrenagem de acrílico cortada a laser para o eixo achatado do micromotor](posts/2026/12/2026-12-27-engrenagem-sob-medida-em-acrilico-cortado-a-laser-para-o-eix.md)
 - 2026-12-26 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Excitador BC548 com V_CE perto de zero: saída ceifando a 0,2 V de pico](posts/2026/12/2026-12-26-problema-encontrado-v-ce-do-excitador-perto-de-zero-e-saida-.md)
 - 2026-12-25 · **Sukuna** · [Motor de identidade multifonte em Python puro: módulos, evidências e catálogo intocado](posts/2026/12/2026-12-25-arquitetura-do-motor-de-identidade-multifonte-em-python-puro.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-21 · **Sistema de estoque e cardápio** · [Estoque como livro de movimentos: saldo no produto e saldo_apos em cada lançamento](posts/2026/12/2026-12-21-estoque-como-livro-de-movimentos-saldo-no-produto-e-saldo-ap.md)
 - 2026-12-20 · **Sukuna** · [9 títulos que viraram a palavra título e foram fixados pelo IMDb](posts/2026/12/2026-12-20-9-titulos-que-viraram-a-palavra-titulo-e-foram-fixados-pelo-.md)
 - 2026-12-19 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [Seguidor de linha com duas portas: MELC = SE'·PWM e MDLC = SD'·PWM](posts/2026/12/2026-12-19-seguidor-de-linha-com-duas-portas-melc-se-pwm-e-mdlc-sd-pwm.md)
-- 2026-12-18 · **Braço hidráulico de papelão (banca do 1º módulo)** · [Solução 1: MDF na base e na peça 3 desloca o centro de massa e leva a carga de 50 g para 170–180 g](posts/2026/12/2026-12-18-solucao-1-deslocar-o-centro-de-massa-com-mdf-e-levar-a-carga.md)
 
 ## Por projeto
 
@@ -56,6 +56,10 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - [separar-artistas.py: regravar tags de FLAC com mutagen sem tocar no áudio](posts/2026/12/2026-12-07-separar-artistas-py-regravar-tags-de-flac-com-mutagen-sem-to.md) · 2026-12-07
 - [Build de imagem Docker que derrubou o servidor por 10 minutos](posts/2026/12/2026-12-15-build-de-imagem-docker-que-derrubou-o-servidor-por-10-minuto.md) · 2026-12-15
 - [Paleta por gênero contra daltonismo: quando 8 cores são demais](posts/2026/12/2026-12-23-paleta-por-genero-validada-contra-daltonismo-quando-8-cores-.md) · 2026-12-23
+
+### Extensão GNOME de área de transferência
+
+- [Por que um histórico da área de transferência no Wayland precisa rodar dentro do GNOME Shell](posts/2026/12/2026-12-28-por-que-um-historico-da-area-de-transferencia-no-wayland-pre.md) · 2026-12-28
 
 ### Gerador de documentos com IA
 

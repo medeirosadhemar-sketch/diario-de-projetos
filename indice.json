@@ -274,5 +274,11 @@
     "titulo": "Engrenagem de acrílico cortada a laser para o eixo achatado do micromotor",
     "projeto": "Braço de papelão com motores CC (banca do 2º módulo)",
     "caminho": "posts/2026/12/2026-12-27-engrenagem-sob-medida-em-acrilico-cortado-a-laser-para-o-eix.md"
+  },
+  {
+    "data": "2026-12-28",
+    "titulo": "Por que um histórico da área de transferência no Wayland precisa rodar dentro do GNOME Shell",
+    "projeto": "Extensão GNOME de área de transferência",
+    "caminho": "posts/2026/12/2026-12-28-por-que-um-historico-da-area-de-transferencia-no-wayland-pre.md"
   }
 ]
