@@ -280,5 +280,11 @@
     "titulo": "Por que um histórico da área de transferência no Wayland precisa rodar dentro do GNOME Shell",
     "projeto": "Extensão GNOME de área de transferência",
     "caminho": "posts/2026/12/2026-12-28-por-que-um-historico-da-area-de-transferencia-no-wayland-pre.md"
+  },
+  {
+    "data": "2026-12-29",
+    "titulo": "Separar conteúdo de formatação: o arquivo conteudo.js",
+    "projeto": "Gerador de documentos com IA",
+    "caminho": "posts/2026/12/2026-12-29-separar-conteudo-de-formatacao-o-arquivo-conteudo-js.md"
   }
 ]

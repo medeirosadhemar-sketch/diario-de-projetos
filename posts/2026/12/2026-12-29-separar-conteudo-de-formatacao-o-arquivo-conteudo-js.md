@@ -1,0 +1,16 @@
+# Separar conteúdo de formatação: o arquivo conteudo.js
+
+**Projeto:** Gerador de documentos com IA · **Data:** 29/12/2026 · **Série:** parte 2
+
+[▶ Ver a animação](../../../videos/gerador-skills-002-separar-conteudo-de-formatacao-o-arquivo-conteudo-js.mp4)
+
+![O relatório muda só no conteudo.js; a formatação fica toda no gerar.js](../../../imagens/ilustracao-gerador-skills-002-separar-conteudo-de-formatacao-o-arquivo-conteudo-js.png)
+
+![Estrutura do projeto com a parte deste post em destaque: Separar conteúdo de formatação: o arquivo conteudo.js](../../../imagens/gerador-skills-002-separar-conteudo-de-formatacao-o-arquivo-conteudo-js.png)
+
+No Gerador de documentos, a skill que monta relatórios acadêmicos ABNT em Word com a docx-js, a estrutura e a formatação ficam fixas em `scripts/gerar.js`. A cada relatório só muda o `conteudo.js`, um módulo Node que exporta um objeto com `capa`, `folhaRosto`, `resumo`, `corpo`, `referencias`, `apendices` e `anexos`. A chamada é `node gerar.js CONTEUDO.js SAIDA.docx [PAGINAS.json]`. O gerador já cuida do A4, das margens de 3 cm e 2 cm, da Times New Roman 12, do espaçamento 1,5, do recuo de 1,25 cm, dos títulos NBR 6024 e das tabelas IBGE. O arquivo de conteúdo não tem nada disso.\
+O `corpo` é uma lista de blocos: `{ h1 }`, `{ h2, id }`, `{ p }`, `{ pc }` para continuar depois de equação, `{ fig, id, legenda, largura }`, `{ tab }`, `{ quadro }`, `{ eq, id }` e `{ codigo }`. A numeração é feita em duas passadas. Primeiro a função `numerar` percorre o corpo e grava `_num` em cada bloco. As seções seguem a hierarquia (4, 4.6, 4.6.1), figuras, tabelas, quadros e códigos usam um contador único no documento, e as equações zeram a cada `h1`. Nos apêndices, a letra entra no lugar do capítulo (A.1, equação A.1), e um `h1` ali lança erro pedindo h2/h3. Só depois as remissões são resolvidas pela regex `@(sec|fig|tab|quadro|eq|cod|ap|anx):([\w-]+)`. Assim `@eq:e3-1` vira Equação 3.1, e inserir uma figura no meio renumera as seguintes sem mexer no texto. Remissão sem destino ou bloco desconhecido param a geração. A paginação também sai do tipo do bloco: um `p` seguido de `eq` ganha `keepNext`, linhas de tabela levam `keepNext` e `cantSplit`, e um `codigo` de até 15 linhas fica inteiro numa página.\
+As larguras de coluna vão em DXA, com $1\ \text{cm} = 567$ DXA e largura útil $W = 11906 - 1701 - 1134 = 9071$ DXA. A tabela do Lab01 usa `[1000, 1200, 1200, 1700, 900, 2800]`, que soma 8800 e cabe. Como a formatação de todos os relatórios mora no `gerar.js`, qualquer mudança nele passa pelo `scripts/testar.sh`. Ele gera `exemplo-lab01.js` e `exemplo-recursos.js` e compara o XML com `modelos/referencia-*.docx`. Quando a diferença é intencional, confiro as páginas e gravo a nova referência com `testar.sh --atualizar`. Ficaram três limitações. A primeira: uma tabela que atravessa página repete o cabeçalho, mas não escreve (continua), porque o Word não tem campo para isso, e a saída é dividir a tabela em duas no `conteudo.js`. A segunda: sem o `PAGINAS.json`, o sumário sai com 0 nas páginas. A terceira: um pré ou pós-textual novo só funciona se o `gerar.js` souber desenhá-lo.
+
+---
+`#NodeJS` `#docx` `#ABNT` `#Automacao` `#DocumentGeneration`

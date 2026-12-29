@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**47 posts** em **10 projetos**. Também publicados no LinkedIn.
+**48 posts** em **10 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-29 · **Gerador de documentos com IA** · [Separar conteúdo de formatação: o arquivo conteudo.js](posts/2026/12/2026-12-29-separar-conteudo-de-formatacao-o-arquivo-conteudo-js.md)
 - 2026-12-28 · **Extensão GNOME de área de transferência** · [Por que um histórico da área de transferência no Wayland precisa rodar dentro do GNOME Shell](posts/2026/12/2026-12-28-por-que-um-historico-da-area-de-transferencia-no-wayland-pre.md)
 - 2026-12-27 · **Braço de papelão com motores CC (banca do 2º módulo)** · [Engrenagem de acrílico cortada a laser para o eixo achatado do micromotor](posts/2026/12/2026-12-27-engrenagem-sob-medida-em-acrilico-cortado-a-laser-para-o-eix.md)
 - 2026-12-26 · **Amplificador classe AB com equalizador de três bandas (banca)** · [Excitador BC548 com V_CE perto de zero: saída ceifando a 0,2 V de pico](posts/2026/12/2026-12-26-problema-encontrado-v-ce-do-excitador-perto-de-zero-e-saida-.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-22 · **Launcher para Smart TV** · [Renovação automática da sessão de Developer Mode na LG (webOS)](posts/2026/12/2026-12-22-renovacao-automatica-da-sessao-de-developer-mode-da-lg.md)
 - 2026-12-21 · **Sistema de estoque e cardápio** · [Estoque como livro de movimentos: saldo no produto e saldo_apos em cada lançamento](posts/2026/12/2026-12-21-estoque-como-livro-de-movimentos-saldo-no-produto-e-saldo-ap.md)
 - 2026-12-20 · **Sukuna** · [9 títulos que viraram a palavra título e foram fixados pelo IMDb](posts/2026/12/2026-12-20-9-titulos-que-viraram-a-palavra-titulo-e-foram-fixados-pelo-.md)
-- 2026-12-19 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [Seguidor de linha com duas portas: MELC = SE'·PWM e MDLC = SD'·PWM](posts/2026/12/2026-12-19-seguidor-de-linha-com-duas-portas-melc-se-pwm-e-mdlc-sd-pwm.md)
 
 ## Por projeto
 
@@ -66,6 +66,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - [Arquitetura do gerador: um pipeline de skills do Claude Code com uma tarefa por bloco](posts/2026/11/2026-11-14-arquitetura-do-gerador-um-pipeline-de-skills-do-claude-code-.md) · 2026-11-14
 - [Revisão de estrutura: laço até zero erros e avisos falsos removidos do verificador](posts/2026/11/2026-11-25-laco-de-correcao-ate-zero-erros-e-falsos-positivos-eliminado.md) · 2026-11-25
 - [Gerador de documentos: cinco skills encadeadas sobre a skill docx](posts/2026/12/2026-12-12-gerador-de-documentos-cinco-skills-encadeadas-sobre-a-skill-.md) · 2026-12-12
+- [Separar conteúdo de formatação: o arquivo conteudo.js](posts/2026/12/2026-12-29-separar-conteudo-de-formatacao-o-arquivo-conteudo-js.md) · 2026-12-29
 
 ### Launcher para Smart TV
 
