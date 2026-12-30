@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**48 posts** em **10 projetos**. Também publicados no LinkedIn.
+**49 posts** em **10 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-30 · **Launcher para Smart TV** · [Um main.js para Tizen, webOS e PC: detecção de plataforma em tempo de execução](posts/2026/12/2026-12-30-um-launcher-web-para-duas-plataformas-de-tv-tizen-e-webos-co.md)
 - 2026-12-29 · **Gerador de documentos com IA** · [Separar conteúdo de formatação: o arquivo conteudo.js](posts/2026/12/2026-12-29-separar-conteudo-de-formatacao-o-arquivo-conteudo-js.md)
 - 2026-12-28 · **Extensão GNOME de área de transferência** · [Por que um histórico da área de transferência no Wayland precisa rodar dentro do GNOME Shell](posts/2026/12/2026-12-28-por-que-um-historico-da-area-de-transferencia-no-wayland-pre.md)
 - 2026-12-27 · **Braço de papelão com motores CC (banca do 2º módulo)** · [Engrenagem de acrílico cortada a laser para o eixo achatado do micromotor](posts/2026/12/2026-12-27-engrenagem-sob-medida-em-acrilico-cortado-a-laser-para-o-eix.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-23 · **Dragon** · [Paleta por gênero contra daltonismo: quando 8 cores são demais](posts/2026/12/2026-12-23-paleta-por-genero-validada-contra-daltonismo-quando-8-cores-.md)
 - 2026-12-22 · **Launcher para Smart TV** · [Renovação automática da sessão de Developer Mode na LG (webOS)](posts/2026/12/2026-12-22-renovacao-automatica-da-sessao-de-developer-mode-da-lg.md)
 - 2026-12-21 · **Sistema de estoque e cardápio** · [Estoque como livro de movimentos: saldo no produto e saldo_apos em cada lançamento](posts/2026/12/2026-12-21-estoque-como-livro-de-movimentos-saldo-no-produto-e-saldo-ap.md)
-- 2026-12-20 · **Sukuna** · [9 títulos que viraram a palavra título e foram fixados pelo IMDb](posts/2026/12/2026-12-20-9-titulos-que-viraram-a-palavra-titulo-e-foram-fixados-pelo-.md)
 
 ## Por projeto
 
@@ -75,6 +75,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - [Fundos que pesavam a GPU: só o ativo visível e nenhuma animação contínua](posts/2026/12/2026-12-06-fundos-que-pesavam-a-gpu-so-o-ativo-visivel-e-nenhuma-animac.md) · 2026-12-06
 - [Na LG o Home retoma a tela: vigia que tenta de novo a cada 1,5 s](posts/2026/12/2026-12-14-na-lg-o-home-retoma-a-tela-vigia-que-tenta-de-novo-a-cada-1-.md) · 2026-12-14
 - [Renovação automática da sessão de Developer Mode na LG (webOS)](posts/2026/12/2026-12-22-renovacao-automatica-da-sessao-de-developer-mode-da-lg.md) · 2026-12-22
+- [Um main.js para Tizen, webOS e PC: detecção de plataforma em tempo de execução](posts/2026/12/2026-12-30-um-launcher-web-para-duas-plataformas-de-tv-tizen-e-webos-co.md) · 2026-12-30
 
 ### Sistema de estoque e cardápio
 

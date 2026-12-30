@@ -286,5 +286,11 @@
     "titulo": "Separar conteúdo de formatação: o arquivo conteudo.js",
     "projeto": "Gerador de documentos com IA",
     "caminho": "posts/2026/12/2026-12-29-separar-conteudo-de-formatacao-o-arquivo-conteudo-js.md"
+  },
+  {
+    "data": "2026-12-30",
+    "titulo": "Um main.js para Tizen, webOS e PC: detecção de plataforma em tempo de execução",
+    "projeto": "Launcher para Smart TV",
+    "caminho": "posts/2026/12/2026-12-30-um-launcher-web-para-duas-plataformas-de-tv-tizen-e-webos-co.md"
   }
 ]
