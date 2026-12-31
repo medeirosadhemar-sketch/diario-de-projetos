@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**49 posts** em **10 projetos**. Também publicados no LinkedIn.
+**50 posts** em **10 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2026-12-31 · **Sistema de estoque e cardápio** · [Escritas serializadas no SQLite: threading.Lock, WAL e timeout de 15 s](posts/2026/12/2026-12-31-escritas-serializadas-threading-lock-wal-e-timeout-no-sqlite.md)
 - 2026-12-30 · **Launcher para Smart TV** · [Um main.js para Tizen, webOS e PC: detecção de plataforma em tempo de execução](posts/2026/12/2026-12-30-um-launcher-web-para-duas-plataformas-de-tv-tizen-e-webos-co.md)
 - 2026-12-29 · **Gerador de documentos com IA** · [Separar conteúdo de formatação: o arquivo conteudo.js](posts/2026/12/2026-12-29-separar-conteudo-de-formatacao-o-arquivo-conteudo-js.md)
 - 2026-12-28 · **Extensão GNOME de área de transferência** · [Por que um histórico da área de transferência no Wayland precisa rodar dentro do GNOME Shell](posts/2026/12/2026-12-28-por-que-um-historico-da-area-de-transferencia-no-wayland-pre.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-24 · **Sistema de estoque e cardápio** · [Custo médio ponderado no momento da entrada](posts/2026/12/2026-12-24-custo-medio-ponderado-no-momento-da-entrada.md)
 - 2026-12-23 · **Dragon** · [Paleta por gênero contra daltonismo: quando 8 cores são demais](posts/2026/12/2026-12-23-paleta-por-genero-validada-contra-daltonismo-quando-8-cores-.md)
 - 2026-12-22 · **Launcher para Smart TV** · [Renovação automática da sessão de Developer Mode na LG (webOS)](posts/2026/12/2026-12-22-renovacao-automatica-da-sessao-de-developer-mode-da-lg.md)
-- 2026-12-21 · **Sistema de estoque e cardápio** · [Estoque como livro de movimentos: saldo no produto e saldo_apos em cada lançamento](posts/2026/12/2026-12-21-estoque-como-livro-de-movimentos-saldo-no-produto-e-saldo-ap.md)
 
 ## Por projeto
 
@@ -88,6 +88,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - [Esquema do banco: 9 tabelas e 2 índices para estoque, cardápio, vendas e inventário](posts/2026/12/2026-12-16-esquema-do-banco-9-tabelas-e-2-indices-para-estoque-cardapio.md) · 2026-12-16
 - [Estoque como livro de movimentos: saldo no produto e saldo_apos em cada lançamento](posts/2026/12/2026-12-21-estoque-como-livro-de-movimentos-saldo-no-produto-e-saldo-ap.md) · 2026-12-21
 - [Custo médio ponderado no momento da entrada](posts/2026/12/2026-12-24-custo-medio-ponderado-no-momento-da-entrada.md) · 2026-12-24
+- [Escritas serializadas no SQLite: threading.Lock, WAL e timeout de 15 s](posts/2026/12/2026-12-31-escritas-serializadas-threading-lock-wal-e-timeout-no-sqlite.md) · 2026-12-31
 
 ### Sukuna
 

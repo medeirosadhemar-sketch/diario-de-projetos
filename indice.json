@@ -292,5 +292,11 @@
     "titulo": "Um main.js para Tizen, webOS e PC: detecção de plataforma em tempo de execução",
     "projeto": "Launcher para Smart TV",
     "caminho": "posts/2026/12/2026-12-30-um-launcher-web-para-duas-plataformas-de-tv-tizen-e-webos-co.md"
+  },
+  {
+    "data": "2026-12-31",
+    "titulo": "Escritas serializadas no SQLite: threading.Lock, WAL e timeout de 15 s",
+    "projeto": "Sistema de estoque e cardápio",
+    "caminho": "posts/2026/12/2026-12-31-escritas-serializadas-threading-lock-wal-e-timeout-no-sqlite.md"
   }
 ]

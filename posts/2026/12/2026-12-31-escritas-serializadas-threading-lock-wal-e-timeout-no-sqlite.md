@@ -1,0 +1,16 @@
+# Escritas serializadas no SQLite: threading.Lock, WAL e timeout de 15 s
+
+**Projeto:** Sistema de estoque e cardápio · **Data:** 31/12/2026 · **Série:** parte 5
+
+[▶ Ver a animação](../../../videos/estoque-codigo-005-escritas-serializadas-threading-lock-wal-e-timeout-no-sqlite.mp4)
+
+![Duas threads em mover(): sem a trava uma soma some, com ela as duas ficam](../../../imagens/ilustracao-estoque-codigo-005-escritas-serializadas-threading-lock-wal-e-timeout-no-sqlite.png)
+
+![Estrutura do projeto com a parte deste post em destaque: Escritas serializadas no SQLite: threading.Lock, WAL e timeout de 15 s](../../../imagens/estoque-codigo-005-escritas-serializadas-threading-lock-wal-e-timeout-no-sqlite.png)
+
+No sistema de estoque e cardápio que fiz para uma lanchonete, o backend é um `app.py` com FastAPI e SQLite, e o saldo de cada produto na tabela `produtos` muda pela função `mover()`. Ela faz `SELECT saldo, custo_medio`, calcula `novo = round(saldo + qtd, 4)` em Python e depois grava o `UPDATE` e o `INSERT` em `movimentos`. Os endpoints são `def` síncronos, então o FastAPI roda cada um numa thread do pool e duas requisições podem estar dentro de `mover()` ao mesmo tempo. Se as duas leem $s_0$ antes de qualquer uma gravar, uma somando $q_1$ e outra $q_2$, o esperado é $s_0 + q_1 + q_2$ e o que fica gravado é $s_0 + q_2$, a atualização perdida clássica. O módulo `sqlite3` piora a situação: no modo de transação legado ele só emite `BEGIN` antes de `INSERT`/`UPDATE`/`DELETE`, e o `SELECT` inicial roda fora da transação, então o banco sozinho não protege essa leitura.\
+Resolvi com `TRAVA = threading.Lock()` no módulo e `with TRAVA, banco() as con` nos quatro endpoints que chamam `mover()`: `novo_movimento`, `lote`, `estornar` e `fechar_contagem`. O `banco()` é um context manager que abre `sqlite3.connect(BANCO, timeout=15)`, liga `PRAGMA foreign_keys=ON`, dá `commit()` depois do `yield` e `close()` no `finally`. Como os gerenciadores saem na ordem inversa da entrada, o commit acontece antes de a trava ser liberada, e a próxima thread já lê o saldo gravado. Se `mover()` levanta `HTTPException` no meio de um lote, o commit não roda e o close descarta tudo, inclusive os itens anteriores do lote. O `PRAGMA journal_mode=WAL` roda uma vez em `iniciar()`, já que fica gravado no arquivo, e leituras como `painel` e `listar_produtos` usam só `banco()`, sem trava: veem um retrato consistente, no máximo de um instante atrás. Como os endpoints não são `async def`, esperar a trava prende só uma thread do pool. O `timeout=15` cobre as escritas que não passam pela trava e outro processo que abra o mesmo arquivo.\
+Ficaram limitações. O Lock é do processo: com mais de um worker do uvicorn cada um teria a sua trava, e aí eu precisaria de `BEGIN IMMEDIATE` antes do `SELECT` em `mover()` ou de um `UPDATE produtos SET saldo = saldo + ?` atômico. Além disso, `abrir_contagem` verifica se há contagem aberta e depois insere sem a trava, então duas chamadas juntas podem criar duas, e `contar` tem a mesma forma de ler e depois escrever em `contagem_itens`. Não medi latência nem vazão com escritas concorrentes, nem o custo de abrir uma conexão nova por requisição.
+
+---
+`#Python` `#SQLite` `#FastAPI` `#Concorrencia` `#Backend`
