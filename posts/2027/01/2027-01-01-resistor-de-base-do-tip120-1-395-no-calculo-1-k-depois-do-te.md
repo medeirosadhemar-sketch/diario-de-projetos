@@ -1,0 +1,16 @@
+# Resistor de base do TIP120: 1.395 Ω no cálculo, 1 kΩ depois do teste em pista
+
+**Projeto:** Carrinho seguidor de linha sem microcontrolador (banca) · **Data:** 01/01/2027 · **Série:** parte 6
+
+[▶ Ver a animação](../../../videos/banca-10-sistemas-digitais-006-resistor-de-base-do-tip120-1-395-no-calculo-1-k-depois-do-te.mp4)
+
+![A conta do resistor de base dos TIP120 e os valores que ela virou na montagem](../../../imagens/ilustracao-banca-10-sistemas-digitais-006-resistor-de-base-do-tip120-1-395-no-calculo-1-k-depois-do-te.png)
+
+![Estrutura do projeto com a parte deste post em destaque: Resistor de base do TIP120: 1.395 Ω no cálculo, 1 kΩ depois do teste em pista](../../../imagens/banca-10-sistemas-digitais-006-resistor-de-base-do-tip120-1-395-no-calculo-1-k-depois-do-te.png)
+
+No carrinho seguidor de linha que construímos no grupo, sem microcontrolador, cada motor DC é acionado por um driver com TIP120 comandado direto por portas 74HC em 5 V, e o resistor de base desses drivers (R7 e R8) passou por três valores: 1.395 Ω no memorial, 1,5 kΩ na primeira montagem e 1 kΩ depois do teste em pista. O motor fica no coletor, o emissor vai ao terra e um 1N4007 em antiparalelo absorve o pico indutivo no corte; o barramento de potência é de 8,45 V e a lógica vem de um 7805. Pela teoria, o TIP120 é um Darlington: o ganho fica perto de $\beta_1 \cdot \beta_2$, mas o $V_{BE}$ soma as duas junções (2,5 V no datasheet) e o $V_{CE(sat)}$ é alto, 2,0 V a 3 A. O memorial partiu de $I_C = 224$ mA por transistor e $h_{FE}$ mínimo de 1.000, o que dá $I_{B(min)} = 0{,}224$ mA; com fator de sobressaturação $N = 8$, $I_B = 1{,}792$ mA e $R_B = (5 - 2{,}5)/1{,}792\ \text{mA} \approx 1.395\ \Omega$.\
+Na Banca Intermediária adotamos 1,5 kΩ, da E12. Nos testes em pista, com os motores sob carga real, essa corrente de base ficou insuficiente para acionar os motores de forma robusta, e trocamos R7 e R8 por 1 kΩ, o que resolveu. Refazendo a conta eu mesmo com os dados do memorial, 1,5 kΩ dá $I_B \approx 1{,}67$ mA e $N \approx 7{,}4$, enquanto 1 kΩ dá 2,5 mA e $N \approx 11{,}2$. Aí apareceram três coisas. O arredondamento foi para o lado errado: para garantir saturação, o valor comercial deveria ser o imediatamente abaixo do calculado. A conta também assume 5 V e 2,5 V exatos, e como sobram só 2,5 V no resistor, qualquer queda no nível alto da porta (pela teoria, a saída CMOS 74HC cai abaixo de $V_{CC}$ quando fornece corrente) ou aumento de $V_{BE}$ tira uma fração grande de $I_B$. E os 224 mA são de regime, não descrevem o motor parado tentando arrancar.\
+O 1 kΩ saiu do comportamento em pista, não de uma medição da corrente de partida, que eu não tenho. Pela lista de componentes, cada motor tem dois TIP120 em paralelo e um resistor de base só, enquanto o memorial usou a corrente de um transistor, então preciso ver se $I_B$ foi dimensionada para um ou para o par, porque isso muda o $N$ real de cada um. Também falta conferir os 2,5 mA por saída contra o limite da 74HC no nível alto garantido. E o $V_{CE(sat)}$ não depende do resistor e come parte dos 8,45 V que chegariam ao motor. O próximo passo é medir $I_C$ com o motor travado e o $V_{CE}$ em condução para refazer o memorial com números reais.
+
+---
+`#Eletronica` `#TIP120` `#Darlington` `#HardwareDesign` `#EngenhariaEletronica`

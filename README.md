@@ -2,10 +2,11 @@
 
 Um post técnico por dia sobre os projetos que eu construo: software, automação, infraestrutura doméstica, eletrônica e os laboratórios da engenharia. Cada post pega um ponto só (uma decisão, um algoritmo, um problema resolvido, uma medição) e explica como funciona por dentro.
 
-**50 posts** em **10 projetos**. Também publicados no LinkedIn.
+**51 posts** em **10 projetos**. Também publicados no LinkedIn.
 
 ## Últimos
 
+- 2027-01-01 · **Carrinho seguidor de linha sem microcontrolador (banca)** · [Resistor de base do TIP120: 1.395 Ω no cálculo, 1 kΩ depois do teste em pista](posts/2027/01/2027-01-01-resistor-de-base-do-tip120-1-395-no-calculo-1-k-depois-do-te.md)
 - 2026-12-31 · **Sistema de estoque e cardápio** · [Escritas serializadas no SQLite: threading.Lock, WAL e timeout de 15 s](posts/2026/12/2026-12-31-escritas-serializadas-threading-lock-wal-e-timeout-no-sqlite.md)
 - 2026-12-30 · **Launcher para Smart TV** · [Um main.js para Tizen, webOS e PC: detecção de plataforma em tempo de execução](posts/2026/12/2026-12-30-um-launcher-web-para-duas-plataformas-de-tv-tizen-e-webos-co.md)
 - 2026-12-29 · **Gerador de documentos com IA** · [Separar conteúdo de formatação: o arquivo conteudo.js](posts/2026/12/2026-12-29-separar-conteudo-de-formatacao-o-arquivo-conteudo-js.md)
@@ -15,7 +16,6 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - 2026-12-25 · **Sukuna** · [Motor de identidade multifonte em Python puro: módulos, evidências e catálogo intocado](posts/2026/12/2026-12-25-arquitetura-do-motor-de-identidade-multifonte-em-python-puro.md)
 - 2026-12-24 · **Sistema de estoque e cardápio** · [Custo médio ponderado no momento da entrada](posts/2026/12/2026-12-24-custo-medio-ponderado-no-momento-da-entrada.md)
 - 2026-12-23 · **Dragon** · [Paleta por gênero contra daltonismo: quando 8 cores são demais](posts/2026/12/2026-12-23-paleta-por-genero-validada-contra-daltonismo-quando-8-cores-.md)
-- 2026-12-22 · **Launcher para Smart TV** · [Renovação automática da sessão de Developer Mode na LG (webOS)](posts/2026/12/2026-12-22-renovacao-automatica-da-sessao-de-developer-mode-da-lg.md)
 
 ## Por projeto
 
@@ -44,6 +44,7 @@ Um post técnico por dia sobre os projetos que eu construo: software, automaçã
 - [Dois barramentos: LM117 em 8,45 V para os motores e 7805 em 5 V para a lógica](posts/2026/12/2026-12-03-dois-barramentos-lm117-em-8-45-v-para-os-motores-e-7805-em-5.md) · 2026-12-03
 - [PWM de velocidade com NE555 astável e potenciômetro de 10 kΩ](posts/2026/12/2026-12-09-pwm-de-velocidade-com-ne555-astavel-e-potenciometro-de-10-k.md) · 2026-12-09
 - [Seguidor de linha com duas portas: MELC = SE'·PWM e MDLC = SD'·PWM](posts/2026/12/2026-12-19-seguidor-de-linha-com-duas-portas-melc-se-pwm-e-mdlc-sd-pwm.md) · 2026-12-19
+- [Resistor de base do TIP120: 1.395 Ω no cálculo, 1 kΩ depois do teste em pista](posts/2027/01/2027-01-01-resistor-de-base-do-tip120-1-395-no-calculo-1-k-depois-do-te.md) · 2027-01-01
 
 ### Dragon
 

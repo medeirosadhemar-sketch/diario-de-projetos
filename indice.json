@@ -298,5 +298,11 @@
     "titulo": "Escritas serializadas no SQLite: threading.Lock, WAL e timeout de 15 s",
     "projeto": "Sistema de estoque e cardápio",
     "caminho": "posts/2026/12/2026-12-31-escritas-serializadas-threading-lock-wal-e-timeout-no-sqlite.md"
+  },
+  {
+    "data": "2027-01-01",
+    "titulo": "Resistor de base do TIP120: 1.395 Ω no cálculo, 1 kΩ depois do teste em pista",
+    "projeto": "Carrinho seguidor de linha sem microcontrolador (banca)",
+    "caminho": "posts/2027/01/2027-01-01-resistor-de-base-do-tip120-1-395-no-calculo-1-k-depois-do-te.md"
   }
 ]
